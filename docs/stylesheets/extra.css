@@ -5,3 +5,27 @@
 
   --md-typeset-a-color: var(--md-primary-fg-color);
 }
+
+/* Responsive grid of embedded videos */
+.md-typeset .videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.md-typeset .videos figure {
+  width: 100%;
+  margin: 0;
+}
+
+.md-typeset .videos iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.md-typeset .videos figcaption {
+  max-width: none;
+  margin: 0.5em 0 0;
+}
