@@ -31,7 +31,7 @@ repositories' state.
 - [Pro Git book](https://git-scm.com/book/en/v2)
 - Git Cheat Sheet
     - [GitHub](https://education.github.com/git-cheat-sheet-education.pdf)
-    - [GitLab](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
+    - [GitLab](https://docs.gitlab.com/topics/git/commands/)
     - [Atlassian](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
     - _Note:_ does not matter by which git cheat sheet you follow, but either of
       them are a very quick way to known the main git CLI commands and the
@@ -476,7 +476,7 @@ This process of solving merge conflicts can be manually done by editing the file
 and choosing the final version. In alternative, you can use a merge conflict
 tool, such as
 [Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
-or [vimdiff](https://git-scm.com/docs/vimdiff/en).
+or [vimdiff](https://git-scm.com/docs/vimdiff).
 
 ## Final Notes
 
