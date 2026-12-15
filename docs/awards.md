@@ -1,5 +1,10 @@
 # Awards
 
+1st place
+with the Best Track Time award at the
+Dragster competition of the RoboCup Portugal Open (FNR) 2026,
+Barcelos, Portugal, April 2026.
+
 3rd place
 with the Best Robot (technical-scientific solution) and
 Cheetah (best average time) awards at the
@@ -21,22 +26,23 @@ Athens, Greece, February 2024.
 
 1st and 2nd places at the
 Robot@Factory 4.0 competition of the Portuguese Robotics Open (FNR) 2023,
-Tomar, Portugal, May 2023.
+Tomar, Portugal, April 2023.
 
 1st place at the
 Robot@Factory 4.0 competition of the Portuguese Robotics Open (FNR) 2022,
 Santa Maria da Feira, Aveiro, Portugal, May 2022.
 
-ABB 2020 Award relative to the
+ABB 2020 Award (awarded in 2021) relative to the
 M.Sc. thesis with the best classification developed on one of the following
 themes: Renewable Energies, Industrial Automation, or Robotics.
 
 3rd place at the
 Robot@Factory Lite competition of the Portuguese Robotics Open (FNR) 2019,
-Gondomar, Porto, Portugal, May 2019.
+Gondomar, Porto, Portugal, April 2019.
 
 2nd place in the
 challenge All Aboard IKEA of the competition Academic Games of Engineering,
-AEFEUP, Porto, Portugal, April 2019.
+AEFEUP, Porto, Portugal, March 2019.
 
-Merit Scholarship for the academic year 2016/2017 (best 12 out of 6000).
+Merit Scholarship for the academic year 2016/2017 (best 12 out of 6000),
+Direção-Geral do Ensino Superior (DGES), Portugal, 2019.
