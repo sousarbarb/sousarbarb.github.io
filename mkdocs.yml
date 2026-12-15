@@ -55,8 +55,8 @@ theme:
   font:
     text: Red Hat Text
     code: JetBrains Mono
-  favicon: assets/logo/sousarbarb_penguin_logo_0-padding.svg
-  logo: assets/logo/sousarbarb_penguin_logo_white_0-padding.svg
+  favicon: assets/logo/sousarbarb_ricoslam_penguin_favicon.svg
+  logo: assets/logo/sousarbarb_ricoslam_penguin_logo.svg
 
 # Additional configuration
 extra:
