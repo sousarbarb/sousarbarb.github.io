@@ -32,6 +32,8 @@ Links:
   ([sousarbarb/phd-thesis](https://github.com/sousarbarb/phd-thesis))
 - _Preprint:_
   [10.48550/arXiv.2609.25932](https://doi.org/10.48550/arXiv.2609.25932)
+- _YouTube playlist:_
+  [PhD Thesis: RicoSLAM](https://www.youtube.com/playlist?list=PLvp8fJUEPxYR6GQ2JIyaQezfa_YsO3M4T)
 
 Citation:
 
@@ -47,6 +49,115 @@ Citation:
 > _Unsigned Distance Maps on 2D Point Cloud Registration_.
 > In: 2026 9th Iberian Robotics Conference (ROBOT). Barcelona, Spain (to appear).
 > DOI: [10.48550/arXiv.2609.25932](https://doi.org/10.48550/arXiv.2609.25932)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/sw57J_BvavM"
+    title="SLAM with RicoSLAM on the IILABS 3D nav-a-diff sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=sw57J_BvavM">SLAM on the IILABS 3D nav-a-diff sequence</a> with relocalization</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/XY-qssmrW5Y"
+    title="SLAM with RicoSLAM on the IILABS 3D nav-a-omni sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=XY-qssmrW5Y">SLAM on the IILABS 3D nav-a-omni sequence</a> with relocalization</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/9MO4jHxiwLw"
+    title="SLAM with RicoSLAM on the IILABS 3D loop sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=9MO4jHxiwLw">SLAM on the IILABS 3D loop sequence</a> with relocalization</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/xDo-xlpguTg"
+    title="SLAM with RicoSLAM on the IILABS 3D slippage sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=xDo-xlpguTg">SLAM on the IILABS 3D slippage sequence</a> with relocalization</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/lP-wYbCiyWk"
+    title="Dynamics removal with RicoSLAM on the IILABS 3D data"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=lP-wYbCiyWk">Dynamics removal on the IILABS 3D data</a> with different
+  configurations of RicoSLAM</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/fdY6bE3Vyt8"
+    title="SLAM with RicoSLAM on the Flowbotic data (24 October 2025)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=fdY6bE3Vyt8">SLAM on the Flowbotic data (24 October 2025)</a> with
+  online dynamics removal</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/EPf01lgXyIQ"
+    title="SLAM with RicoSLAM on the Flowbotic data (27 October 2025)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=EPf01lgXyIQ">SLAM on the Flowbotic data (27 October 2025)</a> with
+  online dynamics removal</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/lL-fXY0ga6o"
+    title="SLAM with RicoSLAM on the Flowbotic data (28 October 2025)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=lL-fXY0ga6o">SLAM on the Flowbotic data (28 October 2025)</a> with
+  online dynamics removal</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/8hL7B-FI4G8"
+    title="SLAM with RicoSLAM on the KUKA data"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=8hL7B-FI4G8">SLAM on the KUKA data</a> with RicoSLAM</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/H_QbceeODJI"
+    title="Dynamics removal with RicoSLAM on the KUKA data"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=H_QbceeODJI">Dynamics removal on the KUKA data</a> with RicoSLAM</figcaption>
+</figure>
+</div>
 
 ## Online and Offline GMapping Nodes for ROS 1
 
@@ -66,6 +177,51 @@ Links:
   [sousarbarb/slam\_gmapping](https://github.com/sousarbarb/slam_gmapping)
 - _Original repository:_
   [ros-perception/slam\_gmapping](https://github.com/ros-perception/slam_gmapping)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/DFoTsI_hcT0"
+    title="SLAM with GMapping on the IILABS 3D nav-a-diff sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=DFoTsI_hcT0">SLAM on the IILABS 3D nav-a-diff sequence</a> with GMapping</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/dVHQhiZS2YA"
+    title="SLAM with GMapping on the IILABS 3D nav-a-omni sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=dVHQhiZS2YA">SLAM on the IILABS 3D nav-a-omni sequence</a> with GMapping</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/s1Ur4qiwUps"
+    title="SLAM with GMapping on the IILABS 3D loop sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=s1Ur4qiwUps">SLAM on the IILABS 3D loop sequence</a> with GMapping</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/CDPnp_aTn5A"
+    title="SLAM with GMapping on the IILABS 3D slippage sequence"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=CDPnp_aTn5A">SLAM on the IILABS 3D slippage sequence</a> with GMapping</figcaption>
+</figure>
+</div>
 
 ## Integrating Multimodal Perception into Ground Mobile Robots
 
@@ -92,6 +248,8 @@ Links:
 - _DOI:_ [10.1109/ICARSC65809.2025.10970176](https://doi.org/10.1109/ICARSC65809.2025.10970176)
 - _Preprint:_
   [10.13140/RG.2.2.29381.15845/1](https://doi.org/10.13140/RG.2.2.29381.15845/1)
+- _YouTube playlist:_
+  [Integrating Multimodal Perception into Ground Mobile Robots](https://www.youtube.com/playlist?list=PLvp8fJUEPxYSkKsOrCN5FzjuhhSfVgSuR)
 
 Citation:
 
@@ -101,6 +259,55 @@ Citation:
 > In: 2025 IEEE International Conference on Autonomous Robot Systems and
 > Competitions (ICARSC), pp. 104-111. Madeira, Portugal.
 > DOI: [10.1109/ICARSC65809.2025.10970176](https://doi.org/10.1109/ICARSC65809.2025.10970176)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/WVrReQ25QqM"
+    title="Revised Hangfa Discovery Q2: online 2D SLAM with SLAM Toolbox"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=WVrReQ25QqM">2D SLAM with SLAM Toolbox</a> using the Hokuyo UST-10LX
+  2D laser scanner</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/-2JkbiUvdYg"
+    title="Revised Hangfa Discovery Q2: online 3D SLAM with VineSLAM (Livox Mid-360)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=-2JkbiUvdYg">3D SLAM with VineSLAM</a> using the Livox Mid-360
+  3D LiDAR</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/f_6HYKMqyvc"
+    title="Revised Hangfa Discovery Q2: online 3D SLAM with VineSLAM (RoboSense RS-HELIOS-5515)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=f_6HYKMqyvc">3D SLAM with VineSLAM</a> using the RoboSense
+  RS-HELIOS-5515 3D LiDAR</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/TV9T50mZklc"
+    title="Revised Hangfa Discovery Q2: 2D localisation and RGBD data (RealSense L515)"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=TV9T50mZklc">2D localisation and RGBD data</a> from the Intel RealSense
+  L515 camera</figcaption>
+</figure>
+</div>
 
 ## From Competition to Classroom: A Hands-on Approach to Robotics Learning
 
@@ -151,6 +358,22 @@ Links:
 - _Original repository:_
   [ros-simulation/stage\_ros](https://github.com/ros-simulation/stage_ros)
 
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/_yuxjVfWXok"
+    title="Graph SLAM with relocalization using the Stage simulator"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=_yuxjVfWXok">Graph SLAM with relocalization</a>, with the robot and the
+  2D laser scanner simulated in Stage</figcaption>
+</figure>
+</div>
+
 ## A Robotic Framework for the Robot@Factory 4.0 Competition
 
 Robotic competitions stand as platforms to propel the forefront of robotics
@@ -171,6 +394,9 @@ Links:
 - _DOI:_ [10.1109/ICARSC61747.2024.10535935](https://doi.org/10.1109/ICARSC61747.2024.10535935)
 - _Preprint:_
   [10.13140/RG.2.2.29701.77283](https://doi.org/10.13140/RG.2.2.29701.77283)
+- _YouTube playlists:_
+  [Robot@Factory 2023](https://www.youtube.com/playlist?list=PLvp8fJUEPxYT8sAByXptjetaSgl28VxxH),
+  [Robot@Factory 2022](https://www.youtube.com/playlist?list=PLvp8fJUEPxYR13wTYem5suJp8_--02_mJ)
 
 Citation:
 
@@ -181,6 +407,99 @@ Citation:
 > In: 2024 IEEE International Conference on Autonomous Robot Systems and
 > Competitions (ICARSC), pp. 66-73. Paredes de Coura, Portugal.
 > DOI: [10.1109/ICARSC61747.2024.10535935](https://doi.org/10.1109/ICARSC61747.2024.10535935)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/l_40_cLnHjA"
+    title="5dpo at Robot@Factory 4.0 2023: Stage 1"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=l_40_cLnHjA">Stage 1 of the 2023 edition</a>: boxes carried directly to
+  the output warehouse</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/a-uQZHJO_Nc"
+    title="5dpo at Robot@Factory 4.0 2023: Stage 2"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=a-uQZHJO_Nc">Stage 2 of the 2023 edition</a>: two of the boxes processed
+  by machine B</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/aGCZyLkpOL8"
+    title="5dpo at Robot@Factory 4.0 2023: Stage 3"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=aGCZyLkpOL8">Stage 3 of the 2023 edition</a>: boxes processed by machines
+  A and B</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/n43WYKxIqsw"
+    title="5dpo at Robot@Factory 4.0 2022: Round 1"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=n43WYKxIqsw">Round 1 of the 2022 edition</a>: boxes carried directly to
+  the output warehouse</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/MOmQtHFp82c"
+    title="5dpo at Robot@Factory 4.0 2022: Round 2"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=MOmQtHFp82c">Round 2 of the 2022 edition</a>: two of the boxes processed
+  by machine A or B</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/vSFL1KaYRLA"
+    title="5dpo at Robot@Factory 4.0 2022: Round 3"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=vSFL1KaYRLA">Round 3 of the 2022 edition</a>: boxes processed by machines
+  A and B</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/VArIFxVrD18"
+    title="5dpo at Robot@Factory 4.0 2023: Extended Kalman Filter with a 2D laser scanner and wheeled odometry"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=VArIFxVrD18">Extended Kalman Filter (EKF)</a> with a 2D laser scanner
+  and wheeled odometry</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/9FkX7WDq794"
+    title="5dpo at Robot@Factory 4.0 2022: task generator interface"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=9FkX7WDq794">Task generator interface</a> of the 2022 edition, showing
+  the boxes in the warehouses and machines</figcaption>
+</figure>
+</div>
 
 ## Robot Pose Estimation Based on Wheeled Odometry
 
@@ -222,6 +541,8 @@ Links:
   [10.1109/ICARA60736.2024.10553006](https://doi.org/10.1109/ICARA60736.2024.10553006)
 - _Preprint:_
   [10.13140/RG.2.2.11269.32480](https://doi.org/10.13140/RG.2.2.11269.32480)
+- _YouTube playlist:_
+  [Line Fitting-Based Corner-Like Detector for 2D Laser Scanners Data](https://www.youtube.com/playlist?list=PLvp8fJUEPxYQjsuJAeiBVLEKuBU4Otu7e)
 
 Citation:
 
@@ -230,6 +551,32 @@ Citation:
 > In: 2024 10th International Conference on Automation, Robotics and Applications
 > (ICARA), pp. 210-216. Athens, Greece.
 > DOI: [10.1109/ICARA60736.2024.10553006](https://doi.org/10.1109/ICARA60736.2024.10553006)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/desB9LX4hck"
+    title="Line fitting-based corner-like detector: feature extraction results"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=desB9LX4hck">Feature extraction results</a> of the corner-like detector</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/7wEFrGKgg7E"
+    title="Line fitting-based corner-like detector: grid-based SLAM experiment"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=7wEFrGKgg7E">Grid-based SLAM experiment</a> with GMapping, using only
+  the corner-like features and wheeled odometry</figcaption>
+</figure>
+</div>
 
 ## A Systematic Literature Review on Long-Term Localization and Mapping for Mobile Robots
 
@@ -286,6 +633,8 @@ Links:
   [10.1007/s10846-022-01630-3](https://doi.org/10.1007/s10846-022-01630-3)
 - _Preprint:_
   [10.13140/RG.2.2.22803.35364](https://doi.org/10.13140/RG.2.2.22803.35364)
+- _YouTube playlist:_
+  [OptiOdom](https://www.youtube.com/playlist?list=PLvp8fJUEPxYTynUkIx7ltScg7alYVlSM3)
 
 Citation:
 
@@ -293,3 +642,79 @@ Citation:
 > _OptiOdom: a Generic Approach for Odometry Calibration of Wheeled Mobile Robots_.
 > Journal of Intelligent & Robotic Systems, **105**(2):39.
 > DOI: [10.1007/s10846-022-01630-3](https://doi.org/10.1007/s10846-022-01630-3)
+
+Videos:
+
+<div class="videos">
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/vQiXODcl8AM"
+    title="OptiOdom: circular calibration path for differential and tricycle robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=vQiXODcl8AM">Circular calibration path</a> for differential and tricycle robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/CvF51IZsQmI"
+    title="OptiOdom: circular calibration path for omnidirectional robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=CvF51IZsQmI">Circular calibration path</a> for omnidirectional robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/46TuJRBOhmg"
+    title="OptiOdom: square calibration path for differential and tricycle robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=46TuJRBOhmg">Square calibration path</a> for differential and tricycle robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/nd9dXBhOpag"
+    title="OptiOdom: square calibration path for omnidirectional robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=nd9dXBhOpag">Square calibration path</a> for omnidirectional robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/0lgjnxHiaRY"
+    title="OptiOdom: arbitrary calibration path for differential and tricycle robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=0lgjnxHiaRY">Arbitrary calibration path</a> for differential and tricycle robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/syLmiqRihNc"
+    title="OptiOdom: arbitrary calibration path for omnidirectional robots"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=syLmiqRihNc">Arbitrary calibration path</a> for omnidirectional robots</figcaption>
+</figure>
+<figure>
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/7pCSBVoqyEs"
+    title="OptiOdom: calibration of the OptiTrack motion capture system"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="encrypted-media; fullscreen; picture-in-picture"
+    allowfullscreen></iframe>
+  <figcaption><a href="https://www.youtube.com/watch?v=7pCSBVoqyEs">Calibration of the OptiTrack motion capture system</a>,
+  used as ground-truth</figcaption>
+</figure>
+</div>
