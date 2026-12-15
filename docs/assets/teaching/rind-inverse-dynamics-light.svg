@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 264" width="776" height="264" role="img" aria-labelledby="t d" font-family="Red Hat Text, Helvetica Neue, Arial, sans-serif">
+<title id="t">Inverse dynamics control of a robot manipulator</title>
+<desc id="d">Block diagram: a trajectory planner feeds the outer loop controller, which corrects the tracking error; the inner loop controller compensates the dynamics and commands the joint torques of the robot. Both controllers receive the measured joint positions and velocities.</desc>
+<rect x="0.5" y="0.5" width="775" height="263" rx="12" fill="#FAFAFA" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="24" y="40" width="140" height="116" rx="10" fill="#FFFFFF" stroke="#595959" stroke-width="2"/>
+<text x="94" y="68" font-size="19" font-weight="700" fill="#000000" text-anchor="middle">Trajectory</text>
+<text x="94" y="91" font-size="19" font-weight="700" fill="#000000" text-anchor="middle">planner</text>
+<text x="94" y="119" font-size="16" font-weight="400" fill="#595959" text-anchor="middle">desired</text>
+<text x="94" y="139" font-size="16" font-weight="400" fill="#595959" text-anchor="middle">motion</text>
+<rect x="212" y="40" width="140" height="116" rx="10" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="282" y="68" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Outer loop</text>
+<text x="282" y="91" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">controller</text>
+<text x="282" y="119" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">corrects</text>
+<text x="282" y="139" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">tracking error</text>
+<rect x="400" y="40" width="140" height="116" rx="10" fill="#000000" stroke="#000000" stroke-width="2"/>
+<text x="470" y="68" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Inner loop</text>
+<text x="470" y="91" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">controller</text>
+<text x="470" y="119" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">compensates</text>
+<text x="470" y="139" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">the dynamics</text>
+<rect x="588" y="40" width="140" height="116" rx="10" fill="#FFFFFF" stroke="#595959" stroke-width="2"/>
+<text x="658" y="68" font-size="19" font-weight="700" fill="#000000" text-anchor="middle">Robot</text>
+<text x="658" y="91" font-size="19" font-weight="700" fill="#000000" text-anchor="middle">manipulator</text>
+<text x="658" y="119" font-size="16" font-weight="400" fill="#595959" text-anchor="middle">3-link</text>
+<text x="658" y="139" font-size="16" font-weight="400" fill="#595959" text-anchor="middle">SCARA</text>
+<path d="M166 98H202" fill="none" stroke="#1A56DB" stroke-width="2.4" stroke-linejoin="round"/><path d="M201 92L211 98L201 104Z" fill="#1A56DB"/>
+<path d="M354 98H390" fill="none" stroke="#1A56DB" stroke-width="2.4" stroke-linejoin="round"/><path d="M389 92L399 98L389 104Z" fill="#1A56DB"/>
+<path d="M542 98H578" fill="none" stroke="#1A56DB" stroke-width="2.4" stroke-linejoin="round"/><path d="M577 92L587 98L577 104Z" fill="#1A56DB"/>
+<text x="188" y="84" font-size="19" font-style="italic" font-weight="600" fill="#1A56DB" text-anchor="middle">q<tspan dy="-7" font-size="13">d</tspan></text>
+<text x="376" y="84" font-size="19" font-style="italic" font-weight="600" fill="#1A56DB" text-anchor="middle">a<tspan dy="5" font-size="13">q</tspan></text>
+<text x="564" y="84" font-size="19" font-style="italic" font-weight="600" fill="#1A56DB" text-anchor="middle">τ</text>
+<path d="M730 98H752V216H282V168" fill="none" stroke="#1A56DB" stroke-width="2.4" stroke-linejoin="round"/><path d="M276 168L282 158L288 168Z" fill="#1A56DB"/>
+<path d="M730 98H752V216H470V168" fill="none" stroke="#1A56DB" stroke-width="2.4" stroke-linejoin="round"/><path d="M464 168L470 158L476 168Z" fill="#1A56DB"/>
+<text x="517" y="243" font-size="17" font-weight="400" fill="#595959" text-anchor="middle">Measured joint positions and velocities</text>
+</svg>

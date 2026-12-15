@@ -39,8 +39,8 @@ theme:
         icon: material/link
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
-      scheme: sousarbarb
-      primary: custom
+      scheme: default
+      primary: black
       accent: custom
       toggle:
         icon: material/toggle-switch
@@ -48,7 +48,7 @@ theme:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: black
-      accent: indigo
+      accent: custom
       toggle:
         icon: material/toggle-switch-off
         name: Switch to system preference

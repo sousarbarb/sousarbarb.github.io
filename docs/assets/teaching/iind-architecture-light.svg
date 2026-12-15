@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 578" width="720" height="578" role="img" aria-labelledby="t d" font-family="Red Hat Text, Helvetica Neue, Arial, sans-serif">
+<title id="t">Control system architecture of the Industrial Informatics project</title>
+<desc id="d">Four layers from top to bottom: ERP, MES and PLC, developed by the students, and the Shop Floor Simulator, provided. ERP and MES use a protocol chosen by the students, MES and PLC use OPC UA, and PLC and simulator use Modbus TCP.</desc>
+<rect x="0.5" y="0.5" width="719" height="577" rx="12" fill="#FAFAFA" stroke="#DDDDDD" stroke-width="1"/>
+<rect x="24" y="24" width="612" height="92" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<path d="M34 24H124V116H34A10 10 0 0 1 24 106V34A10 10 0 0 1 34 24Z" fill="#000000"/>
+<text x="74" y="79" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">ERP</text>
+<text x="142" y="54" font-size="20" font-weight="600" fill="#000000" text-anchor="start">Enterprise Resource Planning</text>
+<text x="142" y="79" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">Client and supplier orders,</text>
+<text x="142" y="102" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">long-term production plan</text>
+<path d="M74 124V162M67 132L74 123L81 132M67 154L74 163L81 154" fill="none" stroke="#1A56DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="142" y="150" font-size="18" font-weight="600" fill="#1A56DB" text-anchor="start">Protocol chosen by the students</text>
+<rect x="24" y="170" width="612" height="92" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+<path d="M34 170H124V262H34A10 10 0 0 1 24 252V180A10 10 0 0 1 34 170Z" fill="#333333"/>
+<text x="74" y="225" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">MES</text>
+<text x="142" y="200" font-size="20" font-weight="600" fill="#000000" text-anchor="start">Manufacturing Execution System</text>
+<text x="142" y="225" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">Daily production schedule,</text>
+<text x="142" y="248" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">production statistics</text>
+<path d="M74 270V308M67 278L74 269L81 278M67 300L74 309L81 300" fill="none" stroke="#1A56DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="142" y="296" font-size="18" font-weight="600" fill="#1A56DB" text-anchor="start">OPC UA</text>
+<rect x="24" y="316" width="612" height="92" rx="10" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+<path d="M34 316H124V408H34A10 10 0 0 1 24 398V326A10 10 0 0 1 34 316Z" fill="#555555"/>
+<text x="74" y="371" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">PLC</text>
+<text x="142" y="346" font-size="20" font-weight="600" fill="#000000" text-anchor="start">Codesys soft-PLC</text>
+<text x="142" y="371" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">Factory automation</text>
+<text x="142" y="394" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">in IEC 61131-3</text>
+<path d="M74 416V454M67 424L74 415L81 424M67 446L74 455L81 446" fill="none" stroke="#1A56DB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="142" y="442" font-size="18" font-weight="600" fill="#1A56DB" text-anchor="start">Modbus TCP</text>
+<rect x="24" y="462" width="612" height="92" rx="10" fill="#FFFFFF" stroke="#767676" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M34 462H124V554H34A10 10 0 0 1 24 544V472A10 10 0 0 1 34 462Z" fill="#767676"/>
+<text x="74" y="517" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">SFS</text>
+<text x="142" y="492" font-size="20" font-weight="600" fill="#000000" text-anchor="start">Shop Floor Simulator</text>
+<text x="142" y="517" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">Conveyors, machines, warehouse,</text>
+<text x="142" y="540" font-size="18" font-weight="400" fill="#1F1F1F" text-anchor="start">loading dock</text>
+<path d="M648 24H660V408H648" fill="none" stroke="#000000" stroke-width="2"/>
+<g transform="translate(690 216) rotate(-90)"><text x="0" y="0" font-size="18" font-weight="600" fill="#000000" text-anchor="middle">Developed by the students</text></g>
+<path d="M648 462H660V554H648" fill="none" stroke="#595959" stroke-width="2"/>
+<g transform="translate(690 508) rotate(-90)"><text x="0" y="0" font-size="18" font-weight="600" fill="#595959" text-anchor="middle">Provided</text></g>
+</svg>
