@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" role="img" aria-labelledby="t d" font-family="Red Hat Text, Helvetica Neue, Arial, sans-serif">
+<title id="t">Project requirements of the Software Design course</title>
+<desc id="d">Triangle with database, GUI/UX and client-server at the corners. Each project combines two of the three; examples on the edges are an online store, a messaging app and a multiplayer game.</desc>
+<rect x="0.5" y="0.5" width="719" height="451" rx="12" fill="#1A1A1A" stroke="#383838" stroke-width="1"/>
+<path d="M140 78L580 78L360 350Z" fill="#262626" stroke="#A8A8A8" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="360" y="166" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">Each project</text>
+<text x="360" y="192" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">combines two</text>
+<text x="360" y="218" font-size="20" font-weight="600" fill="#FFFFFF" text-anchor="middle">of the three</text>
+<rect x="36" y="38" width="208" height="80" rx="12" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+<text x="140" y="75" font-size="23" font-weight="700" fill="#111111" text-anchor="middle">Database</text>
+<text x="140" y="101" font-size="17" font-weight="400" fill="#444444" text-anchor="middle">information system</text>
+<rect x="476" y="38" width="208" height="80" rx="12" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+<text x="580" y="75" font-size="23" font-weight="700" fill="#111111" text-anchor="middle">GUI / UX</text>
+<text x="580" y="101" font-size="17" font-weight="400" fill="#444444" text-anchor="middle">user interface</text>
+<rect x="256" y="310" width="208" height="80" rx="12" fill="#F2F2F2" stroke="none" stroke-width="1"/>
+<text x="360" y="347" font-size="23" font-weight="700" fill="#111111" text-anchor="middle">Client–server</text>
+<text x="360" y="373" font-size="17" font-weight="400" fill="#444444" text-anchor="middle">distributed system</text>
+<rect x="286" y="58" width="148" height="40" rx="20" fill="#242424" stroke="#8AB4F8" stroke-width="2"/>
+<text x="360" y="84" font-size="18" font-weight="600" fill="#8AB4F8" text-anchor="middle">Online store</text>
+<rect x="129" y="216" width="166" height="40" rx="20" fill="#242424" stroke="#8AB4F8" stroke-width="2"/>
+<text x="212" y="242" font-size="18" font-weight="600" fill="#8AB4F8" text-anchor="middle">Messaging app</text>
+<rect x="415" y="216" width="186" height="40" rx="20" fill="#242424" stroke="#8AB4F8" stroke-width="2"/>
+<text x="508" y="242" font-size="18" font-weight="600" fill="#8AB4F8" text-anchor="middle">Multiplayer game</text>
+<text x="360" y="430" font-size="17" font-weight="400" fill="#A8A8A8" text-anchor="middle">Example projects on the edges; teams of three or four students.</text>
+</svg>

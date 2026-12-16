@@ -1,0 +1,185 @@
+/* Neutral colour scheme: black top bar and footer, links as the only accent */
+[data-md-color-primary="black"] {
+  --md-primary-fg-color: #000000;
+  --md-primary-fg-color--light: #333333;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+
+  --md-footer-bg-color: #000000;
+  --md-footer-bg-color--dark: #000000;
+}
+
+[data-md-color-scheme="default"][data-md-color-primary="black"] {
+  --md-typeset-a-color: #1a56db;
+  --md-accent-fg-color: #000000;
+  --md-accent-fg-color--transparent: #0000000f;
+}
+
+[data-md-color-scheme="slate"][data-md-color-primary="black"] {
+  --md-default-fg-color: #ffffffde;
+  --md-default-fg-color--light: #ffffff99;
+  --md-default-fg-color--lighter: #ffffff52;
+  --md-default-fg-color--lightest: #ffffff1f;
+  --md-default-bg-color: #121212;
+  --md-default-bg-color--light: #1212128a;
+  --md-default-bg-color--lighter: #12121242;
+  --md-default-bg-color--lightest: #12121212;
+
+  --md-code-fg-color: #ffffffd1;
+  --md-code-bg-color: #1e1e1e;
+  --md-code-bg-color--light: #1e1e1ee6;
+  --md-code-bg-color--lighter: #1e1e1e8a;
+
+  --md-typeset-kbd-color: #ffffff1f;
+  --md-typeset-kbd-accent-color: #ffffff33;
+  --md-typeset-kbd-border-color: #121212;
+  --md-typeset-table-color: #ffffff1f;
+  --md-typeset-table-color--light: #ffffff09;
+
+  --md-typeset-a-color: #8ab4f8;
+  --md-accent-fg-color: #ffffff;
+  --md-accent-fg-color--transparent: #ffffff1a;
+  --md-accent-bg-color: #121212;
+  --md-accent-bg-color--light: #121212b3;
+}
+
+/* Material tints these surfaces blue and ignores the variables above */
+[data-md-color-primary="black"] .md-header,
+[data-md-color-primary="black"] .md-tabs,
+[data-md-color-primary="black"] .md-nav__source,
+html [data-md-color-primary="black"] .md-nav--primary .md-nav__title[for="__drawer"] {
+  background-color: #000000;
+}
+
+/* Keep the search box visible on the black top bar */
+@media screen and (min-width: 60em) {
+  [data-md-color-primary="black"] .md-search__form {
+    background-color: #ffffff26;
+  }
+
+  [data-md-color-primary="black"] .md-search__form:hover {
+    background-color: #ffffff40;
+  }
+}
+
+/* Responsive grid of embedded videos and images */
+.md-typeset .videos,
+.md-typeset .images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.md-typeset .videos figure,
+.md-typeset .images figure {
+  width: 100%;
+  margin: 0;
+}
+
+.md-typeset .videos iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.md-typeset .videos figcaption,
+.md-typeset .images figcaption {
+  max-width: none;
+  margin: 0.5em 0 0;
+}
+
+/* Home page: introduction next to the photo */
+.md-typeset .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  align-items: center;
+  gap: 2.5rem;
+  clear: both;
+}
+
+.md-typeset .hero h1 {
+  margin-bottom: 0.5em;
+  color: var(--md-default-fg-color);
+  font-size: 2.4em;
+  font-weight: 700;
+}
+
+.md-typeset .hero .headerlink {
+  display: none;
+}
+
+.md-typeset .hero p {
+  margin: 0 0 1em;
+}
+
+.md-typeset .hero > p,
+.md-typeset .hero-text > :last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset .hero .hero-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 0.4rem;
+  object-fit: cover;
+  object-position: 17% 50%;
+}
+
+.md-typeset .hero .md-button {
+  margin: 0.3rem 0.3rem 0 0;
+  padding: 0.5em 1em;
+  border-radius: 0.2rem;
+}
+
+/* Neutral buttons, in line with the black and white colour scheme */
+[data-md-color-primary="black"] .md-typeset .md-button {
+  border-color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button--primary {
+  border-color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color);
+  color: var(--md-default-bg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button:is(:focus, :hover) {
+  border-color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+  color: var(--md-default-fg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button--primary:is(:focus, :hover) {
+  background-color: var(--md-default-fg-color--light);
+  color: var(--md-default-bg-color);
+}
+
+/* Home page: titled captions below the videos */
+.md-typeset .showcase figcaption {
+  font-style: normal;
+  text-align: left;
+}
+
+.md-typeset .showcase figcaption a {
+  display: block;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+
+  .md-typeset .hero > p {
+    order: -1;
+  }
+
+  .md-typeset .hero .hero-photo {
+    aspect-ratio: 16 / 9;
+    object-position: 50% 20%;
+  }
+}
