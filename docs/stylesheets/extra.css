@@ -89,3 +89,97 @@ html [data-md-color-primary="black"] .md-nav--primary .md-nav__title[for="__draw
   max-width: none;
   margin: 0.5em 0 0;
 }
+
+/* Home page: introduction next to the photo */
+.md-typeset .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  align-items: center;
+  gap: 2.5rem;
+  clear: both;
+}
+
+.md-typeset .hero h1 {
+  margin-bottom: 0.5em;
+  color: var(--md-default-fg-color);
+  font-size: 2.4em;
+  font-weight: 700;
+}
+
+.md-typeset .hero .headerlink {
+  display: none;
+}
+
+.md-typeset .hero p {
+  margin: 0 0 1em;
+}
+
+.md-typeset .hero > p,
+.md-typeset .hero-text > :last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset .hero .hero-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 0.4rem;
+  object-fit: cover;
+  object-position: 17% 50%;
+}
+
+.md-typeset .hero .md-button {
+  margin: 0.3rem 0.3rem 0 0;
+  padding: 0.5em 1em;
+  border-radius: 0.2rem;
+}
+
+/* Neutral buttons, in line with the black and white colour scheme */
+[data-md-color-primary="black"] .md-typeset .md-button {
+  border-color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button--primary {
+  border-color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color);
+  color: var(--md-default-bg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button:is(:focus, :hover) {
+  border-color: var(--md-accent-fg-color);
+  background-color: var(--md-accent-fg-color--transparent);
+  color: var(--md-default-fg-color);
+}
+
+[data-md-color-primary="black"] .md-typeset .md-button--primary:is(:focus, :hover) {
+  background-color: var(--md-default-fg-color--light);
+  color: var(--md-default-bg-color);
+}
+
+/* Home page: titled captions below the videos */
+.md-typeset .showcase figcaption {
+  font-style: normal;
+  text-align: left;
+}
+
+.md-typeset .showcase figcaption a {
+  display: block;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+
+  .md-typeset .hero > p {
+    order: -1;
+  }
+
+  .md-typeset .hero .hero-photo {
+    aspect-ratio: 16 / 9;
+    object-position: 50% 20%;
+  }
+}

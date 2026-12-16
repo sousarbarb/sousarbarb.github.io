@@ -86,9 +86,6 @@ extra:
     - icon: fontawesome/brands/instagram
       link: https://www.instagram.com/sousarbarb97
       name: Instagram
-    - icon: fontawesome/brands/reddit-alien
-      link: https://www.reddit.com/u/sousarbarb97
-      name: Reddit
 
 # Markdown extensions
 markdown_extensions:

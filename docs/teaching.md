@@ -1,13 +1,13 @@
 # Teaching
 
-| Semester              | Course                                              | Role              | Supervisor                       |
-| --------------------- | --------------------------------------------------- | ----------------- | -------------------------------- |
-| 2022/23, 2nd semester | [Industrial Informatics](#industrial-informatics)   | Invited Assistant | Prof. Dr. Mário Jorge Sousa      |
-| 2022/23, 1st semester | [Software Design](#software-design)                 | Invited Assistant | Prof. Dr. Mário Jorge Sousa      |
-| 2021/22, 2nd semester | [Industrial Informatics](#industrial-informatics)   | Invited Assistant | Prof. Dr. Mário Jorge Sousa      |
-| 2021/22, 1st semester | [Software Design](#software-design)                 | Invited Assistant | Prof. Dr. Nuno Flores            |
-| 2020/21, 2nd semester | [Industrial Robotics](#industrial-robotics)         | Trainee Assistant | Prof. Dr. António Paulo Moreira  |
-| 2019/20, 1st semester | [Project FEUP](#project-feup)                       | Tutor             | —                                |
+| Semester              | Course                                              | Role              | Supervisor                                                 |
+| --------------------- | --------------------------------------------------- | ----------------- | ---------------------------------------------------------- |
+| 2022/23, 2nd semester | [Industrial Informatics](#industrial-informatics)   | Invited Assistant | Prof. Dr. Mário Jorge Sousa                                |
+| 2022/23, 1st semester | [Software Design](#software-design)                 | Invited Assistant | Prof. Dr. Mário Jorge Sousa, Prof. Dr. Armando Jorge Sousa |
+| 2021/22, 2nd semester | [Industrial Informatics](#industrial-informatics)   | Invited Assistant | Prof. Dr. Mário Jorge Sousa                                |
+| 2021/22, 1st semester | [Software Design](#software-design)                 | Invited Assistant | Prof. Dr. Nuno Flores                                      |
+| 2020/21, 2nd semester | [Industrial Robotics](#industrial-robotics)         | Trainee Assistant | Prof. Dr. António Paulo Moreira                            |
+| 2019/20, 1st semester | [Project FEUP](#project-feup)                       | Tutor             | —                                                          |
 
 ## Industrial Informatics (MSc in ECE @ FEUP) { #industrial-informatics }
 

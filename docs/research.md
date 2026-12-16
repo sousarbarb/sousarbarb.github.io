@@ -2,7 +2,7 @@
 
 My research is on Autonomous Mobile Robots (AMRs) for industrial environments,
 mainly on localization and mapping, calibration, and control.
-Most of this work is developed at
+Most of this work was developed at
 [CRIIS - Centre for Robotics in Industry and Intelligent Systems](https://www.inesctec.pt/en/centres/criis/)
 from [INESC TEC](https://www.inesctec.pt/en/) and in the scope of my PhD in
 Electrical and Computers Engineering (ECE) at the
@@ -20,8 +20,8 @@ Electrical and Computers Engineering (ECE) at the
 ## Simultaneous Localization and Mapping (SLAM) { #slam }
 
 SLAM is the main topic of my research and of my PhD Thesis,
-_RicoSLAM: Localization and Mapping in Dynamic Environments_, submitted in June
-2026.
+_RicoSLAM: Localization and Mapping in Dynamic Environments_, approved in
+September 2026.
 On a factory floor, the people, vehicles, and materials around the robot are
 constantly moving.
 A SLAM algorithm must deal with these changes while tracking the robot, and the
@@ -300,10 +300,10 @@ Publications:
 
 Robotic competitions are a good way of testing localization, control, and
 navigation algorithms on real robots.
-I am a member of the [5dpo Robotics Team](https://5dpo.github.io/), which won the
-2022 and 2023 editions of the Robot@Factory 4.0 competition, where an
-omnidirectional robot transports boxes in a small-scale factory, and the 2026
-edition of the Dragster competition.
+I was a member of the [5dpo Robotics Team](https://5dpo.github.io/) (June 2020 —
+June 2026), which won the 2022 and 2023 editions of the Robot@Factory 4.0
+competition, where an omnidirectional robot transports boxes in a small-scale
+factory, and the 2026 edition of the Dragster competition.
 The [framework](open-source.md#a-robotic-framework-for-the-robotfactory-40-competition)
 developed for Robot@Factory 4.0 is open-source and received the
 **Best Paper Award** at ICARSC 2024.
