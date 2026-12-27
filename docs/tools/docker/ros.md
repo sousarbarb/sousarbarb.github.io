@@ -92,15 +92,14 @@ docker run --rm -it <name:tag> bash
 
 ### Quick Guide
 
-1. Configure the Visual Studio Code based on requirements for Docker development
-   (see [Visual Studio Code Requirements](index.md#requirements) for further
-   information)
+1. Set up Visual Studio Code for Docker development
+   (see [Visual Studio Code Requirements](index.md#requirements))
 2. Clone the repository and open the example for container-based ROS development
    with Visual Studio Code
     ```sh
     git clone git@github.com:sousarbarb/sousarbarb.github.io.git
 
-    cd sousarbarb.github.io.git/src/docker/ros/
+    cd sousarbarb.github.io/src/docker/ros/
     code .
     ```
 3. Use the command (**++ctrl+shift+p++** :material-arrow-right:
@@ -112,19 +111,19 @@ docker run --rm -it <name:tag> bash
 **`.devcontainer/`**
 
 - Define multiple `devcontainer.json` files for different containers
-- Separation on folders by the containers / services names is just for
-  organization purposes
+- The folders are named after the containers / services only to keep them
+  organized
 
 **`devcontainer.json` files**
 
 - Link to the `docker-compose.yml` file in the root of the project
-- Selects the service (in our case, directly the container) to execute the Dev
+- Select the service (in our case, directly the container) that runs the Dev
   Container
 - `"postCreateCommand": "echo 'source /opt/ros/<ROS DISTRO>/setup.bash' >> ~/.bashrc && echo 'source /home/ros_ws/<devel|install>/setup.bash' >> ~/.bashrc"`
-    - upon the creation of the container, add the source of the ROS environment
-      variables to the `~/.bashrc`
+    - when the container is created, adds the commands that source the ROS
+      environment to `~/.bashrc`
 - `"postStartCommand": "bash .devcontainer/ros1noetic/setup.sh"`
-    - facilitates the build and setup of the project inside the container before
-      interacting with it
+    - builds and sets up the project inside the container before you interact
+      with it
 - See [https://containers.dev/implementors/json_reference/](https://containers.dev/implementors/json_reference/)
   for further information on the Dev Container metadata reference

@@ -13,16 +13,16 @@
 
 _(March 2022 — August 2022, February 2023 — August 2023)_
 
-This course (M.EEC009, 6 ECTS) taught students to analyse, design, implement,
+This course (M.EEC009, 6 ECTS) taught students to analyze, design, implement,
 and document industrial control systems of medium complexity.
-The program included UML modelling, design patterns for industrial applications
+The program included UML modeling, design patterns for industrial applications
 (ISA-88 and ISA-95), object-oriented programming in IEC 61131-3, distributed
 programming in IEC 61499, and technologies for industrial integration (e.g.,
 OPC UA and XML).
 
 In the laboratory classes, the students developed the control system of a
 flexible manufacturing cell, a project worth 65% of the final grade.
-The system was composed of three subsystems:
+The system had three subsystems:
 
 - **Enterprise Resource Planning (ERP):** receives the client orders and
   computes the long-term production plan, including the orders to suppliers and
@@ -55,12 +55,12 @@ by André Restivo.
   <figcaption>The same plant running in SFS</figcaption>
 </figure>
 
-I lectured two of the three laboratory classes in 2021/22 (74 students enrolled
+I taught two of the three laboratory classes in 2021/22 (74 students enrolled
 in the course) and two of the four in 2022/23 (72 students).
-My contributions were the following ones:
+My contributions:
 
-- Project supervision, helping the students to elaborate the architecture of
-  their industrial control system
+- Project supervision, helping the students design the architecture of their
+  industrial control system
 - Small development examples (e.g., usage of OPC UA with Codesys)
 - [SFS release 1.1.5](https://github.com/sousarbarb/sfs/tree/devel_infi_202223),
   used in 2022/23 with minor later changes by Prof. Dr. Mário Jorge Sousa:
@@ -77,7 +77,7 @@ This course (M.EEC001, 6 ECTS) taught software engineering concepts, methods,
 and techniques, so that students could apply them in the design and development
 of software systems.
 The learning outcomes included documenting requirements with user stories,
-UML modelling, object-oriented programming, unit testing, version control, and
+UML modeling, object-oriented programming, unit testing, version control, and
 the planning and management of an agile development process.
 
 In the laboratory classes, teams of three or four students developed a software
@@ -93,9 +93,9 @@ so that we could support them during the development.
   <figcaption>Project requirements, with an example for each pair</figcaption>
 </figure>
 
-I lectured two of the eight laboratory classes in both 2021/22 (146 students
+I taught two of the eight laboratory classes in both 2021/22 (146 students
 enrolled in the course) and 2022/23 (175 students).
-My contributions were the following ones:
+My contributions:
 
 - Project supervision during the semester
 - Documented examples of how to configure the C++ and Java development
@@ -124,12 +124,12 @@ Prof. Dr. António Paulo Moreira (supervisor) and Prof. Dr. Paulo G. Costa.
   <figcaption>Control architecture of inverse dynamics</figcaption>
 </figure>
 
-My contributions were the following ones:
+My contributions:
 
 - Theoretical class (two hours, in English) on the dynamics of robot
   manipulators, inverse dynamics control, and its application to a 3-link SCARA
   manipulator
-- Laboratory work, lectured to four classes, in which the students implemented
+- Laboratory work, taught to four classes, in which the students implemented
   the two control loops in the SimTwo simulator and observed the effect of
   gravity with the robot in horizontal and vertical orientations
 - Supporting material: laboratory guide, SimTwo base code, and MATLAB scripts to

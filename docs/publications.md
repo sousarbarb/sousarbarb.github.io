@@ -200,7 +200,7 @@ INESC TEC.
 
 **Sousa, R.B.** (2026).
 _RicoSLAM: Localization and Mapping in Dynamic Environments_.
-Ph.D. Thesis in
+PhD thesis in
 Electrical and Computers Engineering (ECE) at the
 Faculty of Engineering, University of Porto (FEUP).
 [[url]](https://doi.org/10.13140/RG.2.2.14980.28806)
@@ -208,9 +208,9 @@ Faculty of Engineering, University of Porto (FEUP).
 
 **Sousa, R.B.** (2020).
 _Odometry and Extrinsic Sensor Calibration on Mobile Robots_.
-M.Sc. Thesis in
+MSc thesis in
 Electrical and Computers Engineering (ECE) at the
 Faculty of Engineering, University of Porto (FEUP).
-**ABB 2020 Award** for the M.Sc. thesis with the best classification in
+**ABB 2020 Award** for the MSc thesis with the highest grade in
 Renewable Energies, Industrial Automation, or Robotics.
-[[url]](https://www.researchgate.net/publication/348752014)
+[[url]](https://doi.org/10.13140/RG.2.2.27052.28802)

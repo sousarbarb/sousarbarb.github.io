@@ -1,6 +1,6 @@
 # NVIDIA Drivers
 
-##  Proprietary GPU Drivers PPA
+## Proprietary GPU Drivers PPA
 
 ```sh
 lspci | grep -i nvidia

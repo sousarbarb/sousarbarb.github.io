@@ -19,11 +19,10 @@ git --help
 - [GitKraken](https://www.gitkraken.com/)
 - [Git source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 
-_Note:_ personally, I prefer to use the Command-Line Interface (CLI) of git, to
-better understand how the workflow of managing git repositories work. Still,
-GUI clients can be of great help to visualise the Git branch tree, manage
-tags/submodules, while giving a more graphic perspective of the
-repositories' state.
+_Note:_ personally, I prefer the Command-Line Interface (CLI) of Git, because it
+helps me understand how managing Git repositories works. Still, GUI clients are
+a great help to visualize the Git branch tree, manage tags and submodules, and
+get a more graphic view of the state of a repository.
 
 ### Useful Links
 
@@ -33,9 +32,8 @@ repositories' state.
     - [GitHub](https://education.github.com/git-cheat-sheet-education.pdf)
     - [GitLab](https://docs.gitlab.com/topics/git/commands/)
     - [Atlassian](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
-    - _Note:_ does not matter by which git cheat sheet you follow, but either of
-      them are a very quick way to known the main git CLI commands and the
-      respective usage
+    - _Note:_ it does not matter which cheat sheet you follow, any of them is a
+      quick way to learn the main Git CLI commands and how to use them
 - Agile Git
     - [How to use GitLab for Agile software development (GitLab)](https://about.gitlab.com/blog/2018/03/05/gitlab-for-agile-software-development/)
     - [Agile Git branching strategies in 2023 (Medium)](https://medium.com/@amid.ukr/agile-git-branching-strategies-in-2023-caeead79ddd)
@@ -51,7 +49,7 @@ repositories' state.
 
 ## Version Control System (VCS)
 
-- VCS allows to:
+- A VCS allows you to:
     - Record changes made to a file(s) over time
     - Revert selected files / entire project back to a previous state
     - Compare changes between versions
@@ -86,7 +84,7 @@ v3-->file
 end
 ```
 
-### Centralised VCS
+### Centralized VCS
 
 - Single server that contains all the versioned files
 - Users checkout a particular version of the files from the central place
@@ -102,9 +100,9 @@ end
           changes
         - Slow speed delays development (difficult time branching the version
           tree and dealing with merge conflicts)
-    - Backups are mandatory (if storage of the central database becomes corrupt
-      without any backups, entire history of the project would be lose, except
-      for whatever single snapshots people happen to have in their local
+    - Backups are mandatory (if the storage of the central database becomes
+      corrupt without any backups, the entire history of the project is lost,
+      except for whatever single snapshots people happen to have on their local
       machines)
 - _Examples:_
   [Concurrent Versions System (CVS)](https://cvs.nongnu.org/),
@@ -134,9 +132,9 @@ end
       the server to restore it
     - Every clone is a full backup of all the data
 - No difference between a server and a client (but one or more computers can be
-  used as a central point of synchronisation)
+  used as a central point of synchronization)
 - Allows lots of different workflows
-    - Work well with having several remote repositories they can work with
+    - Deals well with having several remote repositories to work with
     - E.g., hierarchical model of repositories
 - _Examples:_
   [Git](https://git-scm.com/),
@@ -171,7 +169,7 @@ end
 ## Git Basics
 
 - **Snapshots, Not Differences**
-    - Most other VCS systems store information as a list of file-based changes
+    - Most other VCSs store information as a list of file-based changes
       (aka, delta-based version control)
     - Git thinks of its data as a series of snapshots of a miniature filesystem
         - Every time you commit, Git basically takes a picture of what all the
@@ -202,9 +200,9 @@ end
 
 ### File States
 
-- **Untracked:** files that exist in the working directory but has not been
+- **Untracked:** files that exist in the working directory but have not been
   added to the repository's database
-- **Modified:** changed files but not yet committed to the repository's database
+- **Modified:** files changed but not yet committed to the repository's database
 - **Staged:** modified files marked to go into the next commit snapshot
 - **Committed:** data safely stored in the local database
 
@@ -228,7 +226,7 @@ end
     - `~/.gitconfig` or `~/.config/git/config` (values specific to the user)
     - `[repository path]/.git/config` (configuration specific to the local
       repository)
-    - View all settings and where they are comming from using:
+    - View all settings and where they are coming from using:
       `git config --list --show-origin`
 
 ```sh
@@ -240,31 +238,31 @@ git config --global merge.tool vimdiff
 
 ### SSH Keys
 
-Nowadays, most of Git remote servers, such as [GitHub](https://github.com/) or
+Nowadays, most Git remote servers, such as [GitHub](https://github.com/) or
 [GitLab](https://gitlab.com/), require SSH keys for authentication, enabling
 remote Git operations over SSH.
 
 ```sh
-ssh-keygen -t ed25519 -C "johndoe@exaxmple.com" -f ~/.ssh/github  # create SSH key
+ssh-keygen -t ed25519 -C "johndoe@example.com" -f ~/.ssh/github   # create SSH key
 eval $(ssh-agent -s)                                              # start ssh-agent
 ssh-add ~/.ssh/github                                             # add SSH private key to the ssh-agent
 cat ~/.ssh/github.pub | xclip -selection clipboard                # copy the public key and add to your account
 ```
 
-After adding the SSH to your GitHub and/or GitLab account(s),
-you may test the SSH key with the following commands:
+After adding the SSH key to your GitHub and/or GitLab account(s),
+you can test it with the following commands:
 
 ```sh
 ssh -T git@github.com
 ssh -T git@gitlab.com
 ```
 
-Usually, only one SSH key is need to use in the different Git remote servers.
+Usually, a single SSH key is enough for the different Git remote servers.
 However, if you need to use multiple SSH keys and have problems with the
 authentication, you can create an SSH config file as follows:
 
 ```sh
-touch ~/ssh/config && vim ~/ssh/config
+touch ~/.ssh/config && vim ~/.ssh/config
 ```
 
 **SSH client configuration file**
@@ -317,7 +315,7 @@ git add README  # or --all flag to stage all untracked OR modified files
 git status
 ```
 
-Also, you can add directories (`git add doc/`),
+You can also add directories (`git add doc/`),
 specific files (`git add README CONTRIBUTING`), and
 use wildcards (`git add src/*.cpp`).
 
@@ -325,30 +323,30 @@ use wildcards (`git add src/*.cpp`).
 # Open and edit again the README file in several lines
 vim README
 
-# Exexcute the git add --interactive mode to stage specific patches
+# Execute git add in patch mode to stage specific patches
 git add --patch
 ```
 
 ### Commit
 
-Make a commit, capturing a snapshot of the project's currently staged changes,
-while associating to the commit a log message.
+Make a commit, which captures a snapshot of the currently staged changes of the
+project and associates a log message with it.
 
 ```sh
 git status --short
 git commit -m "First commit"
 ```
 
-If you use `git commit`, Git opens your local code editor set in `core.editor`
-configuration variable to add a short message and a longer one.
-Additionally, you can stage and commit modified files (that are already tracked
+If you use `git commit` alone, Git opens the editor set in the `core.editor`
+configuration variable, where you can write a short message and a longer one.
+You can also stage and commit modified files (that are already tracked
 by the Git database) automatically using `git commit -a -m "<log message>"`.
 
 ### History
 
-We can see by whom and when each commit was made, the commit message, and also
-the SHA-1 hash of each commit. Note that the author information is identified
-by the information set by the corresponding user with the `git config` command.
+The history shows who made each commit and when, the commit message, and the
+SHA-1 hash of each commit. The author is identified by the information that the
+corresponding user set with the `git config` command.
 
 ```sh
 git log                   # commit history of the repository
@@ -372,13 +370,12 @@ git add README
 git diff --staged
 ```
 
-You can also see the changes between branches, between commits, among other
+You can also see the changes between branches or between commits, among other
 possibilities.
 
 ### Undoing Things
 
-- Add some files possibly forgotten from the last commit, or if the commit
-  message was messed up
+- Add files forgotten in the last commit, or fix its commit message
   ```sh
   git add REAME
   git commit -m "Update README"
@@ -398,7 +395,7 @@ possibilities.
 
 ## Branching
 
-- A branch in Git is simply a movable point to a commit
+- A branch in Git is simply a movable pointer to a commit
 - Each time you commit to a branch, the pointer moves forward automatically
 - `HEAD` is a special pointer that always points to the current branch
 
@@ -436,10 +433,10 @@ git merge devel
 
 #### Basic Merge Conflicts
 
-Occasionally, the merge proccess does not go smoothly, if the same part of the
-same file was changed differently in the two branches that will be merged.
-Thus, in this specific case, Git does not create automatically a new merge
-commit. Instead, you may need to edit manually the conflicted file(s):
+Occasionally, the merge process does not go smoothly, because the same part of
+the same file was changed differently in the two branches being merged.
+In this case, Git does not create a new merge commit automatically, and you need
+to edit the conflicted file(s) manually:
 
 ```sh
 $ git status
@@ -472,9 +469,8 @@ no changes added to commit (use "git add" and/or "git commit -a")
   </div>
   ```
 
-This process of solving merge conflicts can be manually done by editing the file
-and choosing the final version. In alternative, you can use a merge conflict
-tool, such as
+You can solve merge conflicts manually, by editing the file and choosing the
+final version. Alternatively, you can use a merge tool, such as
 [Visual Studio Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 or [vimdiff](https://git-scm.com/docs/vimdiff).
 
@@ -483,10 +479,10 @@ or [vimdiff](https://git-scm.com/docs/vimdiff).
 - Commit often
     - Each commit is a snapshot that the codebase can be reverted to
     - Frequent commits offer more opportunities to revert or undo work
-    - Group of commits can be combined into a single commit using a rebase
+    - Groups of commits can be combined into a single commit using a rebase
       to clarify the development log
 - Ensure that you are working with the latest version
-  (multiple developers, each one with its local copy of the codebase)
+  (multiple developers, each one with their own local copy of the codebase)
 - Make detailed notes
 - Review changes before committing
   (staging area can be used to manage and review the changes before doing a
@@ -494,7 +490,7 @@ or [vimdiff](https://git-scm.com/docs/vimdiff).
 - Use branches
     - Enable multiple developers to work in parallel on separate lines of
       development
-    - When development is completed on a branch, then can be merged into the
+    - When the development on a branch is complete, it can be merged into the
       main line of development
 - Agree on a workflow
     - Most VCSs / SCMs are agnostic to the methods of contribution

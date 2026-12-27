@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "zensical",
+      "runtimeExecutable": "/private/tmp/claude-501/s/413406422607/scratchpad/zvenv/bin/zensical",
+      "runtimeArgs": [
+        "serve",
+        "-f",
+        "/Users/sousarbarb97/dev/personal/sousarbarb.github.io/mkdocs.yml",
+        "--dev-addr",
+        "127.0.0.1:8000"
+      ],
+      "port": 8000
+    }
+  ]
+}

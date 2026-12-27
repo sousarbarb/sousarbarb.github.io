@@ -1,13 +1,18 @@
 # Tools
 
-The main goal for the existence of this page is to have a personal record of
-tools used and/or still using through my life.
-Although I have tried to create git repositories to gather some information,
-sometimes it may be difficult to maintain several separate repositories of
-information and/or code.
-Thus, this page is a centralisation of knowledge gained throughout different
-academic and professional experiences.
-Hope it may be of some use for you.
+This section is my personal record of the tools I use, or have used, over the
+years.
+I tried to gather this information in separate git repositories, but several
+repositories of notes and code are hard to maintain.
+So I keep here, in one place, what I learned from different academic and
+professional experiences.
+I hope it is useful to you too.
 
-See the left-side navigation bar to see which tools I have reported in this
-website...
+The guides so far:
+
+- [Operating System (OS)](os/index.md): Ubuntu installation and setup,
+  [NVIDIA drivers](os/nvidia.md), [remote access](os/remote-access.md), and
+  [development environment](os/dev.md)
+- [Git](git.md): version control concepts, setup, local workflow, and branching
+- [Docker](docker/index.md): installation, development inside containers with
+  Visual Studio Code, and [ROS containers](docker/ros.md)

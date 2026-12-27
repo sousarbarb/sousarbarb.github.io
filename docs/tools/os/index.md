@@ -1,7 +1,7 @@
 # Operating System (OS)
 
-This guide is oriented towards Ubuntu-based Linux distributions.
-However, the guide may be adapted for other distributions.
+This guide is written for Ubuntu-based Linux distributions, but it can be
+adapted to other distributions.
 
 ## Create Bootable USB
 
@@ -27,8 +27,8 @@ However, the guide may be adapted for other distributions.
 ## Installation
 
 1. :material-power: Power on or reboot your computer
-2. Press **++del++** or **++esc++** key continuously (depends on the computer
-   maker) to enter into BIOS menu
+2. Press the **++del++** or **++esc++** key repeatedly (depends on the computer
+   maker) to enter the BIOS menu
 3. BIOS Setup :material-arrow-right: Boot :material-arrow-right: Select the
    USB drive as the first boot option
 4. Save the changes and exit the boot screen
@@ -41,14 +41,14 @@ However, the guide may be adapted for other distributions.
     ![Ubuntu Installation Accessibility Options](../../assets/tools/os/2_accessability.png)
 9. Select your keyboard layout
     ![Ubuntu Installation Keyboard Layout](../../assets/tools/os/3_keyboard.png)
-10. _(optional)_ Setup the Internet connection to update the installer
+10. _(optional)_ Set up the Internet connection to update the installer
     ![Ubuntu Installation Internet Setup](../../assets/tools/os/4_internet.png)
 11. _(optional)_ Update the OS installer if needed, and return to step 6
     ![Ubuntu Installation Installer Update](../../assets/tools/os/5_1_installer-update.png)
     ![Ubuntu Installation Installer Update](../../assets/tools/os/5_2_installer-update.png)
 12. Select _Interactive installation_ for the OS installation type
     ![Ubuntu Installation Installation Type](../../assets/tools/os/6_installation-type.png)
-    - Automated installation uses an YAML file for automatic Ubuntu installation
+    - Automated installation uses a YAML file to install Ubuntu automatically
       (see [https://canonical-subiquity.readthedocs-hosted.com/en/latest/reference/autoinstall-reference.html](https://canonical-subiquity.readthedocs-hosted.com/en/latest/reference/autoinstall-reference.html))
 13. Use _Default selection_ to just install the essentials, web browser, and
     basic utilities
@@ -68,8 +68,8 @@ However, the guide may be adapted for other distributions.
 
             ![Ubuntu Installation Disk Setup EFI](../../assets/tools/os/9_disk-setup_2_efi.png)
 
-        - `/` root (remaining of the disk free available size minus, e.g.,
-          16GB for swap area)
+        - `/` root (remaining free space of the disk minus, e.g., 16GB for the
+          swap area)
 
             ![Ubuntu Installation Disk Setup Root](../../assets/tools/os/9_disk-setup_3_root.png)
 
@@ -81,15 +81,15 @@ However, the guide may be adapted for other distributions.
 
         ![Ubuntu Installation Disk Setup Partition Scheme](../../assets/tools/os/9_disk-setup_5_scheme.png)
 
-16. Create your account and setup the computer information settings
+16. Create your account and set up the computer information
     ![Ubuntu Installation User and PC Information](../../assets/tools/os/10_user+pc-information.png)
 17. Select your timezone
     ![Ubuntu Installation Timezone](../../assets/tools/os/11_timezone.png)
 18. Review your installation choices
     ![Ubuntu Installation Review](../../assets/tools/os/12_review.png)
 19. Restart the computer when the installation finishes
-20. Only remove the installation medium (USB stick) when appearing
-    _Please remove the installation medium, then press ENTER_
+20. Only remove the installation medium (USB stick) when the message
+    _Please remove the installation medium, then press ENTER_ appears
 
 ## Setup
 
@@ -102,12 +102,12 @@ However, the guide may be adapted for other distributions.
     - Power: Select _Performance_ (high performance and power usage) mode
     - Power Saving
         - Disable _Dim Screen_ (to avoid reducing the screen brightness)
-        - Disable _Screen Blank_ setting it to _Never_ (does not turn off the
+        - Disable _Screen Blank_ by setting it to _Never_ (does not turn off the
           screen upon inactivity)
     - General: Enable _Show Battery Percentage_
 3. :material-hand-back-left: Privacy & Security
     - :material-lock: Screen Lock
-        - Disable _Blank Screen Delay_ setting it to _Never_
+        - Disable _Blank Screen Delay_ by setting it to _Never_
         - Disable _Automatic Screen Lock_ (does not lock the screen after it
           blanks)
         - Disable _Lock Screen Notifications_

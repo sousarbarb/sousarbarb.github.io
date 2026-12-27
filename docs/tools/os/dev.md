@@ -7,8 +7,8 @@ sudo apt install build-essential gcc-doc gdb gdb-doc -y
 sudo apt install cmake cmake-doc cmake-qt-gui -y
 ```
 
-**Note:** `*-doc` packages in Linux install additional documentation, usually,
-in PDF or HTML format, available in `/usr/share/doc/`.
+**Note:** the `*-doc` packages install additional documentation, usually in PDF
+or HTML format, in `/usr/share/doc/`.
 
 ## Doxygen
 
@@ -39,8 +39,7 @@ sudo apt install terminator -y
 
 1. Open :material-microsoft-visual-studio-code: Visual Studio Code
     - GNOME menu
-    - Terminal (`$ code` | `$ code .` to open the VS Code in the current
-      directory)
+    - Terminal (`$ code` | `$ code .` to open VS Code in the current directory)
 2. :material-view-grid-plus-outline: Extensions
    (**++ctrl+shift+x++** | File :material-arrow-right: Preferences
    :material-arrow-right: Extensions)

@@ -22,9 +22,9 @@ I created the [RicoSLAM](https://github.com/INESCTEC/ricoslam) framework and
 deployed SLAM algorithms and autonomous navigation stacks on-site at six
 industrial companies.
 I hold a PhD in Electrical and Computers Engineering (ECE) from the
-[Faculty of Engineering, University of Porto (FEUP)](https://sigarra.up.pt/feup/en/),
-and I am an author of 15+ peer-reviewed publications, including a Best Paper
-Award.
+[Faculty of Engineering, University of Porto (FEUP)](https://sigarra.up.pt/feup/en/)
+and have authored 15+ peer-reviewed publications, one of which received a Best
+Paper Award.
 
 [Curriculum Vitae](cv.md){ .md-button .md-button--primary }
 [:fontawesome-brands-github:{ .middle } GitHub](https://github.com/sousarbarb){ .md-button }
@@ -49,7 +49,7 @@ Award.
     allowfullscreen></iframe>
   <figcaption><a href="open-source/#ricoslam-localization-and-mapping-in-dynamic-environments">RicoSLAM</a>
   2D SLAM framework for dynamic industrial environments, the main result of my
-  PhD Thesis</figcaption>
+  PhD thesis</figcaption>
 </figure>
 <figure>
   <iframe
@@ -107,23 +107,23 @@ Award.
 
 </div>
 
-## Highlights of 2026
+## Highlights
 
-- **September:** PhD Thesis
+- **September 2026:** PhD thesis
   [_RicoSLAM: Localization and Mapping in Dynamic Environments_](https://doi.org/10.13140/RG.2.2.14980.28806)
   unanimously approved at FEUP
-- **September:** paper
+- **September 2026:** paper
   [_Unsigned Distance Maps on 2D Point Cloud Registration_](https://doi.org/10.48550/arXiv.2609.25932)
   accepted at the 9th Iberian Robotics Conference (ROBOT 2026)
-- **April:** 1st place with the Best Track Time award at the Dragster competition
-  of the RoboCup Portugal Open ([Awards](awards.md))
-- **February:** paper
+- **April 2026:** 1st place with the Best Track Time award at the Dragster
+  competition of the RoboCup Portugal Open ([Awards](awards.md))
+- **February 2026:** paper
   [_CARGO: A Mobile Manipulator Solution for Container Unloading_](https://doi.org/10.1109/ICARA69401.2026.11480416)
   at ICARA 2026
 
-## Contacts
+## Contact
 
-**Ricardo Barbosa Sousa**, Porto, Portugal
+**Ricardo Barbosa Sousa**, Reutlingen, Baden-Württemberg, Germany
 
 :material-email-outline:{ .middle }
 **[sousa.ricardob@outlook.com](mailto:sousa.ricardob@outlook.com)**

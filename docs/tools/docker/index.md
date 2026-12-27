@@ -34,7 +34,6 @@ docker run hello-world
 
 ### Requirements
 
-
 - :material-view-grid-plus-outline: Extensions
    (**++ctrl+shift+x++** | File :material-arrow-right: Preferences
    :material-arrow-right: Extensions)
@@ -45,8 +44,8 @@ docker run hello-world
 ### Container Tools
 
 - :octicons-container-24: Container Tools extension menu in the primary side bar
-  (**++ctrl+b++**) makes it easy to build, manage, an deploy containers
-- Container Explorer facilitates the management of container assets
+  (**++ctrl+b++**) makes it easy to build, manage, and deploy containers
+- The Container Explorer helps you manage container assets
   (containers, images, volumes, networks)
 
 See more information on
@@ -59,7 +58,7 @@ See more information on
 Source:
 [https://code.visualstudio.com/docs/devcontainers/containers](https://code.visualstudio.com/docs/devcontainers/containers)
 
-- Setup a `devcontainer.json` dev container configuration file for your project,
+- Set up a `devcontainer.json` dev container configuration file for your project,
   either located under `.devcontainer/devcontainer.json` or as a
   `.devcontainer.json` file (note the dot-prefix) in the project root
 - Use the command (**++ctrl+shift+p++** :material-arrow-right:
@@ -67,6 +66,7 @@ Source:
   with Visual Studio Code and start developing within the container
 
 **Example**
+
 ```yaml title="docker-compose.yml"
 services:
   ubuntu24:
@@ -138,11 +138,12 @@ services:
 
 !!! Warning
 
-    If you try to remove files inside the shared folder between container and
-		host machine, the following error may appear: _EACCES: permission denied_.
-    This error is due to the changes on the folder's privileges (`$ ll`).
-    A solution is to remove the file with `sudo`, changing back the folder's
-		privileges, among others.
+    If you try to remove files inside the folder shared between the container
+    and the host machine, the following error may appear:
+    _EACCES: permission denied_.
+    This error is due to changes in the folder's permissions (`$ ll`).
+    Possible solutions include removing the file with `sudo` or changing the
+    folder's permissions back.
 
 See more information on
 [Developing inside a Container in Visual Studio Code](https://code.visualstudio.com/docs/devcontainers/containers)

@@ -2,9 +2,8 @@
 
 !!! Tip
 
-    If you want to have a remote graphical output without having a monitor
-    connected to the SBC (AnyDesk, RustDesk, Remmina w/ VNC),
-    use the **HDMI Dummy Plug**.
+    If you want remote graphical output without a monitor connected to the SBC
+    (AnyDesk, RustDesk, Remmina w/ VNC), use an **HDMI dummy plug**.
 
 ## AnyDesk
 
@@ -29,12 +28,12 @@
         - _(optional)_ Enable _Exclude this device from discovery_
     - _(optional)_ :fontawesome-solid-display: Display
         - Set _Best performance_ in the quality
-        - Set _Optimize screen usage (strecht)_ in view mode
+        - Set _Optimize screen usage (stretch)_ in view mode
 
 !!! Tip
 
     If you are having problems connecting to another computer through AnyDesk,
-    try to remove the local cache folder.
+    try removing the local cache folder.
 
     ```sh
     ll ~/.anydesk/
@@ -43,14 +42,15 @@
 
 !!! Warning
 
-    AnyDesk requires both remote access endpoints to have Internet connection.
+    AnyDesk requires both remote access endpoints to have an Internet
+    connection.
 
 !!! Warning
 
-    Some IT managers may lock the remote access through AnyDesk by disabling
+    Some IT managers may block remote access through AnyDesk by disabling
     connections through `*.net.anydesk.com`, even if both endpoints have an
     Internet connection.
-    More information in
+    More information at
     [https://support.anydesk.com/knowledge/firewall](https://support.anydesk.com/knowledge/firewall).
 
 ## RustDesk
@@ -82,13 +82,13 @@
 
 !!! Tip
 
-    RustDesk is an open-source remote access software as an alternative to
-    AnyDesk and similiar applications, allowing your own self-hosted servers
-    and direct IP access to your machine.
+    RustDesk is an open-source alternative to AnyDesk and similar remote access
+    applications. It supports self-hosted servers and direct IP access to your
+    machine.
 
 !!! Warning
 
-    Direct IP access through RustDesk remote connection is unecrypted!
+    Direct IP access through a RustDesk remote connection is unencrypted!
 
 ## Remmina
 
@@ -107,13 +107,13 @@
 
         !!! Warning
 
-            Do not use your account password for remote connection, the client
-            can see the password remotely!
+            Do not use your account password for the remote connection: the
+            client can see the password remotely!
 
 3. Open Remmina on the client side
 4. Open an RDP connection with the address `<IP address>:<port: e.g., 3390>`
 
-**...older Ubuntu versions...**
+**Older Ubuntu versions**
 
 1. Execute the following commands
     ```sh
@@ -141,7 +141,7 @@ ssh <username>@<IP address>
 
 !!! Warning
 
-    SSH 22 default port must be open in your network's firewall settings.
+    The default SSH port (22) must be open in your network's firewall settings.
 
 ## ZeroTier
 
@@ -167,12 +167,12 @@ ssh <username>@<IP address>
     ifconfig  # (1)!
     ```
 
-    1. should appear a new network interface specific to ZeroTier with an
+    1. a new network interface specific to ZeroTier should appear, with an
        auto-assigned **STATIC** IP address
 
-6. Execute remote access through VNC, SSH, or another method that allows IP
-   direct access **using the ZeroTier IP address**
+6. Access the computer remotely through VNC, SSH, or another method that allows
+   direct IP access, **using the ZeroTier IP address**
 
     !!! Warning
 
-        Both devices should be added in your private ZeroTier network
+        Both devices should be added to your private ZeroTier network

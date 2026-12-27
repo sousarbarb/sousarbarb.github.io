@@ -2,9 +2,9 @@
 
 My research is on Autonomous Mobile Robots (AMRs) for industrial environments,
 mainly on localization and mapping, calibration, and control.
-Most of this work was developed at
+I developed most of this work at the
 [CRIIS - Centre for Robotics in Industry and Intelligent Systems](https://www.inesctec.pt/en/centres/criis/)
-from [INESC TEC](https://www.inesctec.pt/en/) and in the scope of my PhD in
+of [INESC TEC](https://www.inesctec.pt/en/) and as part of my PhD in
 Electrical and Computers Engineering (ECE) at the
 [Faculty of Engineering, University of Porto (FEUP)](https://sigarra.up.pt/feup/en/).
 
@@ -19,7 +19,7 @@ Electrical and Computers Engineering (ECE) at the
 
 ## Simultaneous Localization and Mapping (SLAM) { #slam }
 
-SLAM is the main topic of my research and of my PhD Thesis,
+SLAM is the main topic of my research and of my PhD thesis,
 _RicoSLAM: Localization and Mapping in Dynamic Environments_, approved in
 September 2026.
 On a factory floor, the people, vehicles, and materials around the robot are
@@ -30,8 +30,8 @@ resulting map should keep only the static parts of the environment.
 - **Point cloud registration:** 2D laser scans are registered on precomputed
   unsigned distance maps, replacing the nearest-neighbor search of the Iterative
   Closest Point (ICP) with up to O(1) lookups.
-  Part of this work was developed with Prof. Dr. Giorgio Grisetti, during my
-  visiting research period at
+  I developed part of this work with Prof. Dr. Giorgio Grisetti, as a visiting
+  researcher at
   [Sapienza Università di Roma](https://www.uniroma1.it/en/)
   (February 2024 — July 2024)
 - **Graph SLAM:** the back-end of
@@ -49,18 +49,17 @@ resulting map should keep only the static parts of the environment.
   topics
 - **Feature extraction:** a
   [corner-like detector](open-source.md#line-fitting-based-corner-like-detector-for-2d-laser-scanners-data)
-  for 2D laser scanners based on line fitting, evaluated in multiple
+  for 2D laser scanners based on line fitting, evaluated at multiple
   distance-based scales
 - **Benchmarking:** co-creation of the IILABS 3D dataset, which includes data
   from four 3D LiDARs, an IMU, and wheeled odometry, with millimeter-precision
-  ground-truth from the OptiTrack motion capture system.
+  ground truth from the OptiTrack motion capture system.
   The dataset was used to benchmark nine state-of-the-art LiDAR odometry and SLAM
   algorithms
 
-In the experiments performed on the four planar sequences considered from
-IILABS 3D, RicoSLAM obtained the lowest absolute trajectory error compared to
-GMapping and SLAM Toolbox.
-In the scope of
+In the experiments on four planar sequences of IILABS 3D, RicoSLAM obtained a
+lower absolute trajectory error than GMapping and SLAM Toolbox.
+As part of
 [GreenAuto](projects.md#greenauto-green-innovation-for-the-automotive-industry)
 and related projects, I also deployed and tuned SLAM algorithms (Cartographer,
 GMapping, RicoSLAM, and SLAM Toolbox) and INESC TEC's autonomous navigation stack
@@ -92,7 +91,7 @@ on-site at six industrial companies.
 Publications:
 
 - _RicoSLAM: Localization and Mapping in Dynamic Environments_
-  (PhD Thesis, 2026)
+  (PhD thesis, 2026)
   [[url]](https://doi.org/10.13140/RG.2.2.14980.28806)
   [[github]](https://github.com/INESCTEC/ricoslam)
 - _Unsigned Distance Maps on 2D Point Cloud Registration_
@@ -117,9 +116,9 @@ robot itself.
 Errors in the kinematic parameters accumulate in the wheeled odometry, while
 errors in the pose of a sensor relative to the robot affect all of its
 observations.
-I started working on both problems in my M.Sc. Thesis, which received the
-**ABB 2020 Award**, and later in the research on the automatic calibration of
-sensory systems within
+I started working on both problems in my MSc thesis, which received the
+**ABB 2020 Award**, and returned to them in the research on the automatic
+calibration of sensory systems within
 [GreenAuto](projects.md#greenauto-green-innovation-for-the-automotive-industry).
 
 - **Odometry calibration:**
@@ -172,7 +171,7 @@ Publications:
   (ICARSC 2020)
   [[doi]](https://doi.org/10.1109/ICARSC49921.2020.9096154)
 - _Odometry and Extrinsic Sensor Calibration on Mobile Robots_
-  (M.Sc. Thesis, 2020)
+  (MSc thesis, 2020)
   [[url]](https://doi.org/10.13140/RG.2.2.27052.28802)
 
 ## Control systems { #control }
@@ -195,7 +194,7 @@ time.
   a wheel would exceed its maximum speed
 - **Motor control:** a CANopen (CiA 402) driver for the wheel velocity control of
   differential robots and the position reference of tricycle robots and
-  forklifts, developed in the scope of
+  forklifts, developed as part of
   [PRODUTECH R3](projects.md#produtech-r3-recovery-resilience-reindustrialisation-production-technologies-cluster-mobilising-agenda-for-reindustrialisation)
   and deployed on 10+ AMRs from INESC TEC and
   [JPM Industry](https://jpm.pt/en/)
@@ -217,8 +216,8 @@ Publications:
 
 Research on localization, mapping, and perception requires robots that can carry
 different sensors.
-I built from scratch a multimodal perception framework on the Hangfa Discovery Q2
-omnidirectional robots, integrating wheeled odometry, 2D laser scanners, 3D
+I built a multimodal perception framework from scratch on the Hangfa Discovery
+Q2 omnidirectional robots, integrating wheeled odometry, 2D laser scanners, 3D
 LiDARs, and RGBD cameras.
 This work included the 3D modeling, electronics, firmware, network architecture,
 and ROS drivers.
@@ -238,17 +237,17 @@ Publications:
 
 The [projects](projects.md) with industrial partners bring the previous topics
 together in complete robotic solutions.
-In these works, I collaborated with other researchers from INESC TEC and
+In these projects, I worked with other researchers from INESC TEC and
 supervised the R&D work on load detection and teleoperation.
 
 - **Container unloading:** CARGO is a pipeline for a mobile manipulator to unload
   boxes from containers, demonstrated at a warehouse of
   [MC Sonae](https://mc.sonae.pt/).
-  I deployed RicoSLAM in this use case, enabling the robot to localize itself
+  I deployed RicoSLAM in this use case, so that the robot could localize itself
   inside the container
-- **Pallet and metallic box detection:** contribution to a detection pipeline
-  based on deep learning (YOLO) and RGBD data, enabling autonomous load handling
-  in logistics and automotive use cases
+- **Pallet and metallic box detection:** I contributed to a detection pipeline
+  based on deep learning (YOLO) and RGBD data for autonomous load handling in
+  logistics and automotive use cases
 - **Teleoperation over 5G:** I led the first national pilot of AMR teleoperation
   over 5G networks, in collaboration with
   [Flowbotic](https://www.flowbotic.eu/) and

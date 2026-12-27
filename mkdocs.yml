@@ -1,6 +1,9 @@
 site_name: Ricardo B. Sousa Personal Webpage
 site_url: https://sousarbarb.github.io/
 site_author: Ricardo B. Sousa
+site_description: >-
+  Personal webpage of Ricardo B. Sousa, Robotics Researcher working on SLAM and
+  autonomous navigation for mobile robots
 
 # Repository
 repo_name: sousarbarb/sousarbarb.github.io
@@ -13,8 +16,15 @@ copyright: Copyright &copy; 2022 — Present, Ricardo B. Sousa
 plugins:
   - search
 
+# Fail the strict build on broken internal links and anchors
+validation:
+  invalid_links: true
+  invalid_link_anchors: true
+
 theme:
   name: material
+  # Keep the look of Material for MkDocs (the alternative is `modern`)
+  variant: classic
   features:
     - content.action.edit
     - content.action.view
@@ -70,7 +80,7 @@ extra:
       name: GitLab @sousarbarb
     - icon: fontawesome/brands/gitlab
       link: https://gitlab.inesctec.pt/ricardo.b.sousa/
-      name: GitLab INESC TEC @sousarbarb
+      name: GitLab INESC TEC @ricardo.b.sousa
     - icon: fontawesome/brands/orcid
       link: https://orcid.org/0000-0003-4537-5095/
       name: ORCiD
@@ -105,14 +115,18 @@ markdown_extensions:
   - pymdownx.caret
   - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.highlight
   - pymdownx.inlinehilite
   - pymdownx.keys
   - pymdownx.mark
   - pymdownx.smartsymbols
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.tasklist:
@@ -123,6 +137,11 @@ markdown_extensions:
       relative_path: ""
       absolute: false
 
+# Work in progress: shown by `zensical serve` (marked as draft), left out of the
+# published site. To publish, remove it from here and add it to the nav.
+draft_docs: |
+  robotics.md
+
 nav:
   - Home: index.md
   - CV: cv.md
@@ -132,7 +151,6 @@ nav:
   - Publications: publications.md
   - Open-Source: open-source.md
   - Awards: awards.md
-  - Robotics: robotics.md
   - Tools:
       - tools/index.md
       - Operating System (OS):
@@ -146,6 +164,7 @@ nav:
           - ROS: tools/docker/ros.md
 
 extra_javascript:
+  - javascripts/katex.js
   - https://unpkg.com/katex@0/dist/katex.min.js
   - https://unpkg.com/katex@0/dist/contrib/auto-render.min.js
 

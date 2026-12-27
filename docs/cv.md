@@ -7,12 +7,13 @@ takes Simultaneous Localization and Mapping (SLAM) algorithms and navigation
 stacks for Autonomous Mobile Robots (AMRs) from the research prototype stage to
 the factory floor.
 Creator of the [RicoSLAM](https://github.com/INESCTEC/ricoslam) framework.
-Deployment of SLAM algorithms and autonomous navigation stacks on-site at six
+Deployed SLAM algorithms and autonomous navigation stacks on-site at six
 industrial companies.
 Built research mobile robotic platforms and contributed to the
 [IILABS 3D](https://doi.org/10.25747/VHNJ-WM80) dataset for indoor LiDAR-based
 SLAM.
-Author of 15+ peer-reviewed publications, including a Best Paper Award.
+Author of 15+ peer-reviewed publications, one of which received a Best Paper
+Award.
 
 **[CiênciaVITAE](https://www.cienciavitae.pt/D11E-2C67-1CCE) |
 [ORCiD](https://orcid.org/0000-0003-4537-5095) |
@@ -53,33 +54,35 @@ Highlights:
   tracking front-end and the
   [srrg2_solver](https://gitlab.com/sousarbarb_srrg-software/srrg_system)
   optimization back-end.
-  The online/offline dynamics filtering through ray tracing enables AMRs to
-  perform SLAM in highly dynamic, noisy environments while generating cleaner
-  maps for autonomous operation
+  Ray tracing filters the dynamics both online and offline, so AMRs can perform
+  SLAM in highly dynamic, noisy environments and generate cleaner maps for
+  autonomous operation
 - **Industrial deployment:** deployed and tuned SLAM solutions
   ([Cartographer](https://google-cartographer-ros.readthedocs.io/en/latest/),
   [GMapping](https://github.com/sousarbarb/slam_gmapping), RicoSLAM, and
   [SLAM Toolbox](https://github.com/SteveMacenski/slam_toolbox)) and
-  INESC TEC's autonomous navigation stack at six industrial companies
-  (Aumovio Advanced Antenna — former Continental Antenna,
+  INESC TEC's autonomous navigation stack at six industrial companies:
+  Aumovio Advanced Antenna (formerly Continental Antenna),
   [CTT](https://www.ctt.pt/), [IDEPA](https://idepa.com/),
   [JPM Industry](https://jpm.pt/en/), [MC Sonae](https://mc.sonae.pt/), and
-  [WFSCork](https://www.wfscork.com/)), improving mapping results and
-  localization stability for autonomous AMR operation
+  [WFSCork](https://www.wfscork.com/).
+  This work improved the mapping results and the localization stability of the
+  AMRs in autonomous operation
 - **Container unloading:** deployed RicoSLAM in a real-world use case of
-  [MC Sonae](https://mc.sonae.pt/), enabling the AMR to localize itself inside
-  the container, not possible with the currently available open-source solutions
+  [MC Sonae](https://mc.sonae.pt/), so that the AMR could localize itself inside
+  the container, which was not possible with the open-source solutions currently
+  available
   ([ICARA 2026](https://doi.org/10.1109/ICARA69401.2026.11480416))
 - **IILABS 3D dataset:** co-created the dataset (wheeled odometry, IMU, four 3D
   LiDARs, and millimeter-precision OptiTrack ground truth) and benchmarked 9
   state-of-the-art LiDAR odometry/SLAM algorithms
   ([IEEE Access 2025](https://doi.org/10.1109/ACCESS.2025.3643753))
-- **Multimodal perception:** built from scratch the
+- **Multimodal perception:** built the
   [framework](open-source.md#integrating-multimodal-perception-into-ground-mobile-robots)
-  on the Hangfa Discovery Q2 omnidirectional robots (3D modelling, electronics,
-  firmware, network architecture, multimodal sensor integration, and ROS
-  drivers), adopted by INESC TEC researchers across control, fleet management,
-  pallet detection, and 2D/3D SLAM
+  from scratch on the Hangfa Discovery Q2 omnidirectional robots (3D modeling,
+  electronics, firmware, network architecture, multimodal sensor integration,
+  and ROS drivers), which INESC TEC researchers adopted for control, fleet
+  management, pallet detection, and 2D/3D SLAM
   ([ICARSC 2025](https://doi.org/10.1109/ICARSC65809.2025.10970176))
 - **Teleoperation over 5G:** led the first national pilot of AMR teleoperation
   over 5G networks, in collaboration with
@@ -89,14 +92,14 @@ Highlights:
 - **Motor control:** developed a CANopen (CiA 402) motor driver, deployed on 10+
   AMRs from INESC TEC and [JPM Industry](https://jpm.pt/en/)
 - **Load detection:** contributed to a pallet and metallic box detection
-  pipeline (RGB-D, YOLO ONNX in C++), enabling autonomous load handling in
-  logistics and automotive use cases
+  pipeline (RGBD, YOLO ONNX in C++) for autonomous load handling in logistics
+  and automotive use cases
   ([ROBOT 2024](https://doi.org/10.1109/ROBOT61475.2024.10797410))
 - **Gerber file parser:** built a C++ parser (recursive descent approach) for
   industrial printing-on-surfaces applications
   ([IEEE Access 2022](https://doi.org/10.1109/ACCESS.2022.3187042))
 - **National projects:** contributed to four [projects](#projects) with a total
-  institutional financial impact of +5M€
+  institutional financial impact of over 5M€
 
 _Team Leader:_ Héber Miguel Sobreira, PhD
 ([heber.m.sobreira@inesctec.pt](mailto:heber.m.sobreira@inesctec.pt))
@@ -109,7 +112,7 @@ _(February 2024 — July 2024)_
 [Sapienza Università di Roma](https://www.uniroma1.it/en/), Rome, Italy
 
 - Distance map-based point-to-point and point-to-plane registration,
-  leveraging 1st- and 2nd-order derivatives of distance fields
+  using the 1st- and 2nd-order derivatives of distance fields
 - Covariance estimation for registration approaches, derived from the
   approximated Hessian matrix of the Gauss-Newton solver and from the
   Unscented Transform
@@ -121,7 +124,7 @@ _(February 2024 — July 2024)_
   factor graph framework, implementing custom SE(2) pose and registration
   constraints
 - Ray tracing approach to remove dynamic points from scan cloud data
-  prior to registration
+  before registration
 
 _Supervisor:_ Prof. Dr. Giorgio Grisetti
 ([grisetti@diag.uniroma1.it](mailto:grisetti@diag.uniroma1.it))
@@ -211,7 +214,7 @@ Porto, Portugal
   _Odometry and Extrinsic Sensor Calibration on Mobile Robots_
   (DOI: [10.13140/RG.2.2.27052.28802](https://doi.org/10.13140/RG.2.2.27052.28802)),
   **ABB 2020 Award**
-- _GPA:_ 18.29/20 (1st highest among the 149 students completing the ECE
+- _GPA:_ 18.29/20 (highest among the 149 students completing the ECE
   degree at FEUP in 2019/2020)
 - _Supervisors:_
     - Prof. Dr. António Paulo Moreira
@@ -226,8 +229,8 @@ _(September 2012 — July 2015)_
 [Colégio de Gaia](https://www.colgaia.pt/), Porto, Portugal
 
 - _GPA:_ 19.1/20
-- Technological Final Project on an Automated Hydroponic in a
-  Controlled-Environment Room
+- Final technological project: an automated hydroponic system in a
+  controlled-environment room
 
 ### Secondary Music Course in Clarinet { #music }
 
@@ -258,8 +261,8 @@ Porto, Portugal
   (ICP, distance maps), sensor and odometry calibration
 - **Tooling:** Git, GitHub Actions (CI/CD), CMake, GoogleTest, Docker,
   Bash, Linux
-- **Writing:** LaTeX, Typst
-- **Speaking:** Native Portuguese, Fluent English (C1)
+- **Typesetting:** LaTeX, Typst
+- **Languages:** Portuguese (native), English (fluent, C1)
 
 ## Projects
 
@@ -372,9 +375,9 @@ See more in [Publications](publications.md).
   Portuguese Robotics Open (FNR)
 - **2022:** 1st place at the Robot@Factory 4.0 competition of the
   Portuguese Robotics Open (FNR)
-- **2021:** ABB 2020 Award for the M.Sc. thesis with the best classification in
+- **2021:** ABB 2020 Award for the MSc thesis with the highest grade in
   Renewable Energies, Industrial Automation, or Robotics
-- **2019:** Merit Scholarship for the academic year 2016/2017 (best 12 out of
+- **2019:** Merit Scholarship for the academic year 2016/2017 (top 12 out of
   6000), Direção-Geral do Ensino Superior (DGES)
 
 See more in [Awards](awards.md).

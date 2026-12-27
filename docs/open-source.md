@@ -3,19 +3,21 @@
 ## RicoSLAM: Localization and Mapping in Dynamic Environments
 
 RicoSLAM is a 2D Simultaneous Localization and Mapping (SLAM) framework for
-dynamic industrial environments, using 2D laser scanner data and, optionally,
+dynamic industrial environments that uses 2D laser scanner data and, optionally,
 wheeled odometry. The front-end tracker registers the laser scans on precomputed
 unsigned distance maps, replacing the nearest-neighbor search of the Iterative
 Closest Point (ICP) with up to O(1) lookups. The back-end is a factor graph
 built on top of the srrg2\_solver library, including loop closure detection and
-a relocalization policy that bounds the growth of the graph. As for the
+a relocalization policy that bounds the growth of the graph. To deal with the
 environment dynamics, RicoSLAM uses ray tracing both online, to update the local
 map of each keyframe, and offline, to remove dynamic observations from the 2D
-occupancy grid map. In the experiments performed on the
-[IILABS 3D](https://doi.org/10.25747/VHNJ-WM80) dataset, RicoSLAM obtained the
-lowest absolute trajectory error across the four planar sequences considered,
-compared to GMapping and SLAM Toolbox. The framework was developed in the scope
-of my PhD Thesis and has been deployed on-site across six industrial companies.
+occupancy grid map.
+
+In the experiments on four planar sequences of the
+[IILABS 3D](https://doi.org/10.25747/VHNJ-WM80) dataset, RicoSLAM obtained a
+lower absolute trajectory error than GMapping and SLAM Toolbox. I developed the
+framework as part of my PhD thesis, and it has been deployed on-site at six
+industrial companies.
 
 RicoSLAM depends on srrg\_system, a stable version of the
 [SRRG Software](https://gitlab.com/srrg-software) that I made compatible with
@@ -27,7 +29,7 @@ Links:
 - _GitHub:_ [INESCTEC/ricoslam](https://github.com/INESCTEC/ricoslam)
 - _GitLab (SRRG Software):_
   [sousarbarb\_srrg-software/srrg\_system](https://gitlab.com/sousarbarb_srrg-software/srrg_system)
-- _PhD Thesis:_
+- _PhD thesis:_
   [10.13140/RG.2.2.14980.28806](https://doi.org/10.13140/RG.2.2.14980.28806)
   ([sousarbarb/phd-thesis](https://github.com/sousarbarb/phd-thesis))
 - _Preprint:_
@@ -39,7 +41,7 @@ Citation:
 
 > **Sousa, R.B.** (2026).
 > _RicoSLAM: Localization and Mapping in Dynamic Environments_.
-> Ph.D. Thesis in
+> PhD thesis in
 > Electrical and Computers Engineering (ECE) at the
 > Faculty of Engineering, University of Porto (FEUP).
 > DOI: [10.13140/RG.2.2.14980.28806](https://doi.org/10.13140/RG.2.2.14980.28806)
@@ -167,9 +169,9 @@ tf2, keeping the original ones unchanged. The online node has the same role as
 the original node for live SLAM. The offline node reads one or more bag files
 directly and processes them as fast as possible without dropping messages. It
 also saves the estimated robot trajectory in the TUM format and allows setting a
-fixed random seed for repeatable runs. I developed the offline node to evaluate
-the trajectory accuracy of GMapping at the laser scan rate in the scope of my
-PhD Thesis, enabling a fair comparison with RicoSLAM.
+fixed random seed for repeatable runs. I developed the offline node for my PhD
+thesis, to evaluate the trajectory accuracy of GMapping at the laser scan rate
+and compare it fairly with RicoSLAM.
 
 Links:
 
@@ -225,19 +227,18 @@ Videos:
 
 ## Integrating Multimodal Perception into Ground Mobile Robots
 
-Multimodal perception improves the robustness and adaptability of autonomous
-mobile robots by integrating different types of sensors. However, current mobile
-platforms often focus on specific sensor configurations, which may limit their
-extension by the user. This work presents a methodology to integrate multimodal
-perception into a ground mobile platform, incorporating wheel odometry, 2D laser
-scanners, 3D Light Detection and Ranging (LiDAR), and RGBD cameras. The
-repository contains the documentation, designs, and source code of the
-modifications made to the
+Combining different types of sensors makes autonomous mobile robots more robust
+and adaptable, but current mobile platforms often come with a specific sensor
+configuration, which may limit how far the user can extend them. This work
+presents a methodology to integrate multimodal perception into a ground mobile
+platform, with wheeled odometry, 2D laser scanners, 3D Light Detection and
+Ranging (LiDAR), and RGBD cameras. The repository contains the documentation,
+designs, and source code of the modifications made to the
 [Hangfa Discovery Q2](https://www.hangfa-europe.com/en/omni-robot/discovery)
 omnidirectional platform, including the electronics, firmware, mechanical
-mounting of the sensors, and ROS packages compatible with ROS 1 and ROS 2. The
-experiments demonstrated the use of the revised platform in 2D and 3D
-localisation and mapping and in pallet pocket estimation.
+mounting of the sensors, and ROS packages compatible with ROS 1 and ROS 2. In
+the experiments, the revised platform was used for 2D and 3D localization and
+mapping and for pallet pocket estimation.
 
 Links:
 
@@ -299,27 +300,27 @@ Videos:
 <figure>
   <iframe
     src="https://www.youtube-nocookie.com/embed/TV9T50mZklc"
-    title="Revised Hangfa Discovery Q2: 2D localisation and RGBD data (RealSense L515)"
+    title="Revised Hangfa Discovery Q2: 2D localization and RGBD data (RealSense L515)"
     loading="lazy"
     referrerpolicy="strict-origin-when-cross-origin"
     allow="encrypted-media; fullscreen; picture-in-picture"
     allowfullscreen></iframe>
-  <figcaption><a href="https://www.youtube.com/watch?v=TV9T50mZklc">2D localisation and RGBD data</a> from the Intel RealSense
+  <figcaption><a href="https://www.youtube.com/watch?v=TV9T50mZklc">2D localization and RGBD data</a> from the Intel RealSense
   L515 camera</figcaption>
 </figure>
 </div>
 
 ## From Competition to Classroom: A Hands-on Approach to Robotics Learning
 
-University-level robotics courses often emphasise theoretical learning, which
+University-level robotics courses often emphasize theoretical learning, which
 can decrease the engagement and motivation of the students. This work adapts the
 mobile robot developed by the [5dpo Robotics Team](https://5dpo.github.io/) for
-the Robot@Factory 4.0 competition to be used in laboratory classes, bridging the
-gap between simulation and real-world robot operation. The repository contains
-the laboratory guides, covering topics such as beacon-based localisation and the
+the Robot@Factory 4.0 competition to laboratory classes, where the students go
+from simulation to operating a real robot. The repository contains the
+laboratory guides, covering topics such as beacon-based localization and the
 control of an omnidirectional robot, and the ROS 1 packages to run the robot in
 simulation and on the real platform. Student surveys indicated an increase in
-engagement and interest in robotics, while the feedback from the teachers
+engagement and interest in robotics, and the feedback from the teachers
 confirmed that the platform improves the confidence of the students and their
 understanding of robotics.
 
@@ -376,17 +377,16 @@ Videos:
 
 ## A Robotic Framework for the Robot@Factory 4.0 Competition
 
-Robotic competitions stand as platforms to propel the forefront of robotics
-research while nurturing STEM education, serving as hubs of both applied
-research and scientific innovation. In Portugal, the
+Robotic competitions promote both robotics research and STEM education. In
+Portugal, the
 [Portuguese Robotics Open (FNR)](https://www.festivalnacionalrobotica.pt/) is an
-event with several robotic competitions, including the Robot@Factory 4.0
-competition. This competition presents an example of deploying autonomous robots
-on a factory shop floor. Thus, this framework intended for the Robot@Factory 4.0
-competition is modular and open-access, enabling future participants to use and
-improve it in future editions. This work is the culmination of all the knowledge
-acquired by the [5dpo Robotics Team](https://5dpo.github.io/) by winning the
-2022 and 2023 editions of the competition.
+event with several of these competitions, including Robot@Factory 4.0, in which
+an autonomous robot transports boxes between the warehouses and machines of a
+small-scale factory shop floor. This repository contains the framework that the
+[5dpo Robotics Team](https://5dpo.github.io/) developed for the competition. The
+framework is modular and open-access, so that future participants can use and
+improve it. It gathers what the team learned while winning the 2022 and 2023
+editions of the competition.
 
 Links:
 
@@ -520,18 +520,17 @@ Links:
 
 ## Line Fitting-Based Corner-Like Detector for 2D Laser Scanners Data
 
-The extraction of geometric information from the environment may be of interest
-to localisation and mapping algorithms. This feature extraction algorithm is
-intended to detect corner-like points in the 2D laser scan. The proposed
-methodology defines arrival and departure neighbourhoods around each scan point
-and performs local line fitting evaluated in multiple distance-based scales.
-Then, a set of indicators based on line fitting error, the angle between arrival
-and departure lines, and consecutive observation of the same keypoint across
-different scales determine the existence of a corner-like feature. The
-experiments evaluated the corner-like features regarding their relative position
-and observability, achieving standard deviations on the relative position lower
-than the sensor noise and visibility ratios higher than 75% with very low false
-positives rates.
+This feature extraction algorithm detects corner-like points in 2D laser scans,
+a kind of geometric information that may be of interest to localization and
+mapping algorithms. The method defines arrival and departure neighborhoods
+around each scan point and fits a line to each of them at multiple
+distance-based scales. A point is considered a corner-like feature based on a
+set of indicators: the line fitting error, the angle between the arrival and
+departure lines, and the consecutive observation of the same keypoint across
+different scales. The experiments evaluated the relative position and the
+observability of the features. The standard deviations of the relative position
+were lower than the sensor noise, and the visibility ratios were higher than 75%
+with very low false positive rates.
 
 Links:
 
@@ -609,21 +608,19 @@ Citation:
 
 ## OptiOdom: A Generic Approach for Odometry Calibration of Wheeled Mobile Robots
 
-Odometry calibration adjusts the kinematic parameters or directly the robot's
-model to improve the wheeled odometry accuracy. The OptiOdom calibration
-algorithm, generalises the odometry calibration problem. It is developed an
-optimisation-based approach that uses the improved Resilient Propagation without
-weight-backtracking (iRprop-) for estimating the kinematic parameters using only
-the position data of the robot. Even though a calibration path is suggested to
-be used in the calibration procedure, the OptiOdom method is not path-specific.
-In the experiments performed, the OptiOdom was tested using four different
-robots on a square, arbitrary, and suggested calibration paths. The OptiTrack
-motion capture system was used as a ground-truth. Overall, the use of OptiOdom
-led to improvements in the odometry accuracy (in terms of maximum distance and
-absolute orientation errors over the path) over the existent literature while
-being a generalised approach to the odometry calibration problem. The OptiOdom
-and the methods from the literature implemented in the article are available in
-GitHub as an open-source repository.
+Odometry calibration adjusts the kinematic parameters of a robot, or its model
+directly, to improve the accuracy of the wheeled odometry. OptiOdom generalizes
+the odometry calibration problem. It is an optimization-based approach that uses
+the improved Resilient Propagation without weight-backtracking (iRprop-) to
+estimate the kinematic parameters using only the position data of the robot. The
+article suggests a calibration path, but the method is not path-specific. In the
+experiments, OptiOdom was tested with four different robots on square,
+arbitrary, and the suggested calibration paths, with the OptiTrack motion
+capture system as ground truth. OptiOdom improved the odometry accuracy over the
+existing literature, in terms of the maximum distance and absolute orientation
+errors over the path, while remaining a general approach to the problem. The
+repository contains OptiOdom and the methods from the literature implemented for
+the article.
 
 Links:
 
@@ -715,6 +712,6 @@ Videos:
     allow="encrypted-media; fullscreen; picture-in-picture"
     allowfullscreen></iframe>
   <figcaption><a href="https://www.youtube.com/watch?v=7pCSBVoqyEs">Calibration of the OptiTrack motion capture system</a>,
-  used as ground-truth</figcaption>
+  used as ground truth</figcaption>
 </figure>
 </div>
